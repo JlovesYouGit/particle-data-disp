@@ -1,0 +1,5003 @@
+[
+  {
+    "particle_id": "particle_0_1778587493",
+    "name": "SuperMesonStrangeX-1",
+    "mass": 976001543478.237,
+    "charge": -0.7565936189183146,
+    "spin": 8021.8096053161735,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 96882248439.9918,
+      "stability_factor": 0.6310992402969452,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.804498",
+    "field_coordinates": [
+      -5.253444822008586,
+      -7.875569441641661,
+      3.3357448623840824,
+      -3.2375914384923066,
+      -5.16690508414354,
+      -9.797847593398696,
+      -2.9312819236500847,
+      -5.192548014928069,
+      7.253496854226441,
+      6.184262617266249,
+      2.1516804520617594
+    ],
+    "quantum_signature": "f3ad6d8548bbec91",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:28_123_91_36",
+    "eprom_translation": "EPROM:12_37_4"
+  },
+  {
+    "particle_id": "particle_1_1778587493",
+    "name": "SuperMesonStrangeX-2",
+    "mass": 52453675739.97425,
+    "charge": 0.10013643716843325,
+    "spin": 68192.37121379467,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 672295873.3803891,
+      "stability_factor": 0.8615520576475022,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.804732",
+    "field_coordinates": [
+      -7.2278256234459075,
+      3.177840820354165,
+      -9.351802816715782,
+      0.3774492998853347,
+      8.206435732974654,
+      -1.4042670619400628,
+      4.406341772851999,
+      5.377274358004364,
+      -2.375366098650078,
+      9.786650526474318,
+      0.7535140380945666
+    ],
+    "quantum_signature": "e4233f2591dd2268",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:135_28_78_37",
+    "eprom_translation": "EPROM:12_3_34"
+  },
+  {
+    "particle_id": "particle_2_1778587493",
+    "name": "SuperMesonStrangeX-3",
+    "mass": 77165873920.9939,
+    "charge": 0.14454571489342688,
+    "spin": 110305.20535309879,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 1325696100.116329,
+      "stability_factor": 0.9380111298951103,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.804958",
+    "field_coordinates": [
+      5.29905033345462,
+      -3.7077863771113995,
+      5.949412864189053,
+      0.7495556150558063,
+      -2.504271514218866,
+      4.663902397489519,
+      6.718681272092873,
+      -6.822892252869703,
+      -8.438730754795325,
+      4.984541999712988,
+      6.808695950881486
+    ],
+    "quantum_signature": "6fa66b0129f4c5da",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:51_58_110_111",
+    "eprom_translation": "EPROM:22_11_18"
+  },
+  {
+    "particle_id": "particle_3_1778587493",
+    "name": "SuperHadronExoticX-4",
+    "mass": 144330184263.08716,
+    "charge": 0.2239053015613691,
+    "spin": 1927.3131242499321,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 1,
+        "top_quark": 1
+      },
+      "binding_energy": 2351888446.874146,
+      "stability_factor": 0.5644457572755954,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 1,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.EXOTIC_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.805143",
+    "field_coordinates": [
+      2.868829093930902,
+      -7.490185001874852,
+      -9.26898876615801,
+      -1.5925888662984669,
+      -8.763157276246915,
+      -1.4514887868016846,
+      -9.497221340916397,
+      9.159462215042538,
+      -0.8219731624705382,
+      -5.043445133535394,
+      2.7048956311147876
+    ],
+    "quantum_signature": "f16672e432a0a200",
+    "anomaly_score": 0.9999999999999999,
+    "erno_translation": "ERNO:0_81_92_35",
+    "eprom_translation": "EPROM:33_13_17"
+  },
+  {
+    "particle_id": "particle_4_1778587493",
+    "name": "SuperBaryonStrangeX-5",
+    "mass": 868549226659.6754,
+    "charge": -0.44630436705838505,
+    "spin": 67644.4607378929,
+    "composition": {
+      "quark_content": {
+        "down": 3,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 86216054187.50215,
+      "stability_factor": 0.6310992402969452,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.805215",
+    "field_coordinates": [
+      -5.253444822008586,
+      -7.875569441641661,
+      3.3357448623840824,
+      -3.2375914384923066,
+      -5.16690508414354,
+      -9.797847593398696,
+      -2.9312819236500847,
+      -5.192548014928069,
+      7.253496854226441,
+      6.184262617266249,
+      2.1516804520617594
+    ],
+    "quantum_signature": "507dbb68c68f818b",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:94_14_107_83",
+    "eprom_translation": "EPROM:12_37_4"
+  },
+  {
+    "particle_id": "particle_5_1778587493",
+    "name": "SuperMesonStrangeX-6",
+    "mass": 19646633788.91488,
+    "charge": 1.1267995700129068,
+    "spin": 5556.143464079717,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 1950212136.9233582,
+      "stability_factor": 0.6310992402969452,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.805300",
+    "field_coordinates": [
+      -5.253444822008586,
+      -7.875569441641661,
+      3.3357448623840824,
+      -3.2375914384923066,
+      -5.16690508414354,
+      -9.797847593398696,
+      -2.9312819236500847,
+      -5.192548014928069,
+      7.253496854226441,
+      6.184262617266249,
+      2.1516804520617594
+    ],
+    "quantum_signature": "03505864711b5cc8",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:91_13_39_136",
+    "eprom_translation": "EPROM:12_37_4"
+  },
+  {
+    "particle_id": "particle_6_1778587493",
+    "name": "SuperHadronStrangeX-7",
+    "mass": 208981456916.52805,
+    "charge": 1.8483638020564657,
+    "spin": 114422.19979835575,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 18644447687.91925,
+      "stability_factor": 0.5951239526883625,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.805390",
+    "field_coordinates": [
+      -7.158847400742352,
+      2.9498348702374777,
+      -6.535249251287625,
+      1.6249988804305815,
+      9.218642290127036,
+      -9.588821063203405,
+      -5.9412353845606525,
+      8.698767148821435,
+      5.118400663909309,
+      -7.313022648791718,
+      -9.042638062529358
+    ],
+    "quantum_signature": "03e17d2eca0d9204",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:92_126_12_106",
+    "eprom_translation": "EPROM:8_12_29"
+  },
+  {
+    "particle_id": "particle_7_1778587493",
+    "name": "SuperMesonExoticX-8",
+    "mass": 450236248032.6571,
+    "charge": -0.8840770347810767,
+    "spin": 29120.684011488855,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 2,
+        "top_quark": 1
+      },
+      "binding_energy": 33215660747.809574,
+      "stability_factor": 0.5645661043326103,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 2,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.EXOTIC_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.805455",
+    "field_coordinates": [
+      -4.045105411905816,
+      -7.322126863987117,
+      2.8064496069949456,
+      -3.8649318749930845,
+      -9.880726671008084,
+      5.962926333549062,
+      -3.814624069715295,
+      -9.939224485003937,
+      -9.90354108166671,
+      -0.8132652635867377,
+      3.6562021906639153
+    ],
+    "quantum_signature": "e8959227a0dab388",
+    "anomaly_score": 0.9999999999999999,
+    "erno_translation": "ERNO:43_81_49_96",
+    "eprom_translation": "EPROM:36_32_23"
+  },
+  {
+    "particle_id": "particle_8_1778587493",
+    "name": "SuperMesonStrangeX-9",
+    "mass": 305737376857.666,
+    "charge": 0.2212018901000672,
+    "spin": 140617.84355282877,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 13719704508.061832,
+      "stability_factor": 0.739691252905079,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.805530",
+    "field_coordinates": [
+      7.811062624130017,
+      -8.723787560690848,
+      5.030245982499542,
+      -4.304933148453518,
+      -5.277589353304705,
+      -8.262348317635333,
+      5.367211150915674,
+      -3.336686914754077,
+      8.196590372628915,
+      -5.726017109917927,
+      -3.0422617276723756
+    ],
+    "quantum_signature": "1163eeb37028adeb",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:29_101_14_63",
+    "eprom_translation": "EPROM:21_9_5"
+  },
+  {
+    "particle_id": "particle_9_1778587493",
+    "name": "SuperBaryonStrangeX-10",
+    "mass": 519358551449.64185,
+    "charge": -0.12459752649001045,
+    "spin": 173014.44300212356,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 49528951383.088905,
+      "stability_factor": 0.9300980739439351,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.805592",
+    "field_coordinates": [
+      9.226870705135198,
+      8.61570683271433,
+      -5.986755765899585,
+      5.806828289006198,
+      -1.4623352885767442,
+      1.9871987976985022,
+      4.085999784159613,
+      -7.024796819545591,
+      -3.2532232250723636,
+      -1.1900241593693686,
+      -0.8387859011205006
+    ],
+    "quantum_signature": "9b38126f88eba7d4",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:48_91_72_75",
+    "eprom_translation": "EPROM:9_26_15"
+  },
+  {
+    "particle_id": "particle_10_1778587493",
+    "name": "SuperBaryonStrangeX-11",
+    "mass": 264717242331.9082,
+    "charge": -0.014441524621265456,
+    "spin": 57917.938595884116,
+    "composition": {
+      "quark_content": {
+        "down": 3,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 25244924511.450417,
+      "stability_factor": 0.9300980739439351,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.805655",
+    "field_coordinates": [
+      9.226870705135198,
+      8.61570683271433,
+      -5.986755765899585,
+      5.806828289006198,
+      -1.4623352885767442,
+      1.9871987976985022,
+      4.085999784159613,
+      -7.024796819545591,
+      -3.2532232250723636,
+      -1.1900241593693686,
+      -0.8387859011205006
+    ],
+    "quantum_signature": "1e44e4d228459f24",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:2_88_117_66",
+    "eprom_translation": "EPROM:9_26_15"
+  },
+  {
+    "particle_id": "particle_11_1778587493",
+    "name": "SuperHadronStrangeX-12",
+    "mass": 261191150106.83148,
+    "charge": 0.22888360257630833,
+    "spin": 108036.29453548933,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 11359250058.919073,
+      "stability_factor": 0.8199924525318446,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.805723",
+    "field_coordinates": [
+      5.167362866926801,
+      7.637238217171792,
+      6.436958096798513,
+      -7.198253985085503,
+      0.1875999326790101,
+      4.067668024082536,
+      1.9571007532613791,
+      6.395519553215106,
+      8.455251858257668,
+      -8.39930141426542,
+      -5.826036356321207
+    ],
+    "quantum_signature": "acf4906641bab673",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:21_29_135_44",
+    "eprom_translation": "EPROM:34_18_14"
+  },
+  {
+    "particle_id": "particle_12_1778587493",
+    "name": "SuperMesonStrangeX-13",
+    "mass": 38786407487.11682,
+    "charge": 0.2279385198471213,
+    "spin": 5755.988184988562,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 2081761485.2449646,
+      "stability_factor": 0.8509479470184922,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.805785",
+    "field_coordinates": [
+      5.596637782212738,
+      8.837461960129694,
+      0.2662096275547299,
+      -4.119479217889312,
+      5.2135121858345475,
+      1.7782534792530882,
+      3.4209701448923866,
+      -1.3524960630195704,
+      -9.088892684278541,
+      -7.47948810234929,
+      -3.7398792447024887
+    ],
+    "quantum_signature": "d3eccb7deb37ddf6",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:59_23_20_3",
+    "eprom_translation": "EPROM:5_31_21"
+  },
+  {
+    "particle_id": "particle_13_1778587493",
+    "name": "SuperMesonStrangeX-14",
+    "mass": 216178314534.38562,
+    "charge": -0.15140508795319088,
+    "spin": 18311.431978190696,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 20117829086.28171,
+      "stability_factor": 0.9174971518308711,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.805898",
+    "field_coordinates": [
+      -0.8939616394432797,
+      7.249266016603862,
+      -1.4110539140423288,
+      -9.271535264523143,
+      9.075726041438323,
+      0.30865263389179276,
+      9.482841430253973,
+      0.31298435646655065,
+      -4.205573354734766,
+      -9.440175375255004,
+      6.592860536475563
+    ],
+    "quantum_signature": "fa178d65a9559b83",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:44_44_84_100",
+    "eprom_translation": "EPROM:19_17_8"
+  },
+  {
+    "particle_id": "particle_14_1778587493",
+    "name": "SuperBaryonStrangeX-15",
+    "mass": 65578569273.64803,
+    "charge": 0.33182281469820424,
+    "spin": 5443.257695836557,
+    "composition": {
+      "quark_content": {
+        "up": 3,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 2175450981.0548596,
+      "stability_factor": 0.8453850447575594,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.805967",
+    "field_coordinates": [
+      -6.210163303122103,
+      -5.591803585618289,
+      -5.179826263325651,
+      0.8829812942440736,
+      -4.422370403648155,
+      9.61977807767018,
+      -3.4866012454783206,
+      -5.570695594338901,
+      9.77405486880511,
+      6.867591194710837,
+      5.5832206999866045
+    ],
+    "quantum_signature": "5c364988a5f56a6f",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:32_73_128_78",
+    "eprom_translation": "EPROM:37_34_3"
+  },
+  {
+    "particle_id": "particle_15_1778587493",
+    "name": "SuperBaryonStrangeX-16",
+    "mass": 110004705123.71523,
+    "charge": -0.12204184993534384,
+    "spin": 80547.52904069296,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 4784124395.665175,
+      "stability_factor": 0.8199924525318446,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.806057",
+    "field_coordinates": [
+      5.167362866926801,
+      7.637238217171792,
+      6.436958096798513,
+      -7.198253985085503,
+      0.1875999326790101,
+      4.067668024082536,
+      1.9571007532613791,
+      6.395519553215106,
+      8.455251858257668,
+      -8.39930141426542,
+      -5.826036356321207
+    ],
+    "quantum_signature": "1dee787ef83b2d01",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:35_8_83_6",
+    "eprom_translation": "EPROM:34_18_14"
+  },
+  {
+    "particle_id": "particle_16_1778587493",
+    "name": "SuperBaryonStrangeX-17",
+    "mass": 22077162226.550625,
+    "charge": -0.0573058176293098,
+    "spin": 4874.327484378227,
+    "composition": {
+      "quark_content": {
+        "down": 3,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 732370113.5388485,
+      "stability_factor": 0.8453850447575594,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.806119",
+    "field_coordinates": [
+      -6.210163303122103,
+      -5.591803585618289,
+      -5.179826263325651,
+      0.8829812942440736,
+      -4.422370403648155,
+      9.61977807767018,
+      -3.4866012454783206,
+      -5.570695594338901,
+      9.77405486880511,
+      6.867591194710837,
+      5.5832206999866045
+    ],
+    "quantum_signature": "f755ea67909f7a2a",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:52_59_43_54",
+    "eprom_translation": "EPROM:37_34_3"
+  },
+  {
+    "particle_id": "particle_17_1778587493",
+    "name": "SuperHadronStrangeX-18",
+    "mass": 300403057577.40906,
+    "charge": 0.2245027365059139,
+    "spin": 7648.649175778097,
+    "composition": {
+      "quark_content": {
+        "up": 3,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 23411878475.39445,
+      "stability_factor": 0.6404088840227435,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.806184",
+    "field_coordinates": [
+      -2.6001485513375755,
+      1.2145557227123422,
+      -0.38378070158952937,
+      3.6620465254656054,
+      4.320404276690173,
+      2.115216966001226,
+      -2.097693061484902,
+      0.6950618324873048,
+      -1.1154567643141853,
+      -4.668833695709451,
+      7.697899761504345
+    ],
+    "quantum_signature": "8c655a26042fb990",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:59_87_56_102",
+    "eprom_translation": "EPROM:17_25_19"
+  },
+  {
+    "particle_id": "particle_18_1778587493",
+    "name": "SuperHadronX-19",
+    "mass": 47162140112.92298,
+    "charge": 0.9605432215783309,
+    "spin": 71646.2884567667,
+    "composition": {
+      "quark_content": {
+        "up": 3,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 2,
+        "top_quark": 1
+      },
+      "binding_energy": 476634943.1769976,
+      "stability_factor": 0.535711363266543,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 2,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.806249",
+    "field_coordinates": [
+      5.555824764216762,
+      -0.22077128333371654,
+      -9.651336008058859,
+      7.791748653053727,
+      -9.82686193565113,
+      -8.874290451736824,
+      -1.8029388459527969,
+      1.4923697787951955,
+      -8.302662666410818,
+      -6.348449827983167,
+      3.769975571195463
+    ],
+    "quantum_signature": "6673826aa97e2b71",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:95_64_108_95",
+    "eprom_translation": "EPROM:34_29_15"
+  },
+  {
+    "particle_id": "particle_19_1778587493",
+    "name": "SuperHadronStrangeX-20",
+    "mass": 64149880553.79237,
+    "charge": -0.4159837925403856,
+    "spin": 76146.86908052837,
+    "composition": {
+      "quark_content": {
+        "down": 3,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 2878671278.1775,
+      "stability_factor": 0.739691252905079,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.806312",
+    "field_coordinates": [
+      7.811062624130017,
+      -8.723787560690848,
+      5.030245982499542,
+      -4.304933148453518,
+      -5.277589353304705,
+      -8.262348317635333,
+      5.367211150915674,
+      -3.336686914754077,
+      8.196590372628915,
+      -5.726017109917927,
+      -3.0422617276723756
+    ],
+    "quantum_signature": "c3b49e0375fb9af3",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:95_75_114_105",
+    "eprom_translation": "EPROM:21_9_5"
+  },
+  {
+    "particle_id": "particle_20_1778587493",
+    "name": "SuperMesonX-21",
+    "mass": 434269002502.01904,
+    "charge": -0.15394972192471384,
+    "spin": 2990.7292680328133,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 3,
+        "top_quark": 1
+      },
+      "binding_energy": 32667270602.28017,
+      "stability_factor": 0.5363567275222954,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 3,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.806381",
+    "field_coordinates": [
+      -3.950278753810399,
+      -8.910335913416558,
+      1.9165417374298155,
+      -4.255540559203981,
+      8.012243570189664,
+      9.286705968360295,
+      8.99614311955186,
+      -6.907959482270362,
+      -5.348824423414873,
+      4.045375967671381,
+      -8.589720846666552
+    ],
+    "quantum_signature": "15f35322a5d6191c",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:105_42_135_33",
+    "eprom_translation": "EPROM:28_4_17"
+  },
+  {
+    "particle_id": "particle_21_1778587493",
+    "name": "SuperBaryonStrangeX-22",
+    "mass": 148107321621.17508,
+    "charge": 0.3151250148690975,
+    "spin": 127587.12980197858,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 4908083018.618839,
+      "stability_factor": 0.8125155025644175,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.806447",
+    "field_coordinates": [
+      -5.242809237680335,
+      -8.298941401359354,
+      5.28482372305133,
+      -9.247468228501958,
+      5.693972439243192,
+      3.4722646448687033,
+      3.155737798285543,
+      -5.119675864030011,
+      -9.793013162951688,
+      7.525894580058409,
+      6.72075042908617
+    ],
+    "quantum_signature": "0f4c81d58a44733a",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:80_73_56_59",
+    "eprom_translation": "EPROM:22_41_10"
+  },
+  {
+    "particle_id": "particle_22_1778587493",
+    "name": "SuperHadronStrangeX-23",
+    "mass": 798673315486.0107,
+    "charge": 0.14958984915822718,
+    "spin": 419446.9485302437,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 76600076625.91922,
+      "stability_factor": 0.8178383211003234,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.806515",
+    "field_coordinates": [
+      1.388570562044924,
+      1.332469355776615,
+      7.712745777582967,
+      0.6379232984267311,
+      -4.749111741931342,
+      7.599470550467846,
+      8.978499387010476,
+      6.435862456708104,
+      6.239070817855929,
+      -4.9972024030699425,
+      -8.407401600647793
+    ],
+    "quantum_signature": "5474d944a48c4092",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:131_34_20_63",
+    "eprom_translation": "EPROM:28_2_6"
+  },
+  {
+    "particle_id": "particle_23_1778587493",
+    "name": "SuperBaryonStrangeX-24",
+    "mass": 166063674427.86243,
+    "charge": -0.016321647517025407,
+    "spin": 254073.02067484945,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 8280130281.504422,
+      "stability_factor": 0.990399767940697,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.806587",
+    "field_coordinates": [
+      -0.9259506158114021,
+      4.638597679633703,
+      -6.471624408015371,
+      -7.0270589889278074,
+      -7.206183923897833,
+      -9.655447108162239,
+      3.7140084122148274,
+      -6.022329298630695,
+      -2.2957400871843836,
+      -0.2310107792212328,
+      -7.329573620129112
+    ],
+    "quantum_signature": "5db324424968dd5b",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:3_87_94_85",
+    "eprom_translation": "EPROM:27_21_10"
+  },
+  {
+    "particle_id": "particle_24_1778587493",
+    "name": "SuperMesonStrangeX-25",
+    "mass": 219548577549.12338,
+    "charge": -0.45302230991826115,
+    "spin": 64970.66675165382,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 5239593553.882327,
+      "stability_factor": 0.713129277162451,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.806652",
+    "field_coordinates": [
+      -5.975013894558483,
+      -8.670633548190157,
+      8.438007424370532,
+      -2.730418114354034,
+      7.612874210493054,
+      -8.232914217726716,
+      8.599787767670858,
+      8.581939551199358,
+      9.482094070135688,
+      9.690489096458617,
+      1.6945889604921849
+    ],
+    "quantum_signature": "8a85857545e6f999",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:35_119_66_31",
+    "eprom_translation": "EPROM:40_31_12"
+  },
+  {
+    "particle_id": "particle_25_1778587493",
+    "name": "SuperBaryonX-26",
+    "mass": 441209683625.70844,
+    "charge": 0.8418481112477806,
+    "spin": 73407.26478502914,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 3,
+        "top_quark": 1
+      },
+      "binding_energy": 41808236764.62817,
+      "stability_factor": 0.5361764912614111,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 3,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.806718",
+    "field_coordinates": [
+      -8.474260793417447,
+      -8.697215948907605,
+      2.4455439339251583,
+      9.992204191042234,
+      2.956148563795036,
+      3.676861347241296,
+      9.85590432705554,
+      5.4422847717006135,
+      -7.888174342300656,
+      -4.5731485322200065,
+      9.090987327674025
+    ],
+    "quantum_signature": "56fcf97ff48df017",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:134_131_67_52",
+    "eprom_translation": "EPROM:23_8_15"
+  },
+  {
+    "particle_id": "particle_26_1778587493",
+    "name": "SuperMesonStrangeX-27",
+    "mass": 222040728467.64975,
+    "charge": 0.05228481177330567,
+    "spin": 151946.9835226963,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 21175052215.167397,
+      "stability_factor": 0.9300980739439351,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.806784",
+    "field_coordinates": [
+      9.226870705135198,
+      8.61570683271433,
+      -5.986755765899585,
+      5.806828289006198,
+      -1.4623352885767442,
+      1.9871987976985022,
+      4.085999784159613,
+      -7.024796819545591,
+      -3.2532232250723636,
+      -1.1900241593693686,
+      -0.8387859011205006
+    ],
+    "quantum_signature": "25f4b18abf358fab",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:43_19_36_60",
+    "eprom_translation": "EPROM:9_26_15"
+  },
+  {
+    "particle_id": "particle_27_1778587493",
+    "name": "SuperHadronStrangeX-28",
+    "mass": 68965395647.6195,
+    "charge": -1.340334616721005,
+    "spin": 34814.21296514136,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 1310873744.0904555,
+      "stability_factor": 0.6266800930632854,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.806852",
+    "field_coordinates": [
+      -7.3859112206403,
+      -8.112843974632584,
+      -1.9517426099666135,
+      5.257970457496626,
+      -5.9582693754154175,
+      9.40797431646596,
+      9.23561605193385,
+      -7.764884588612686,
+      -9.445988643380645,
+      -0.2270666626280189,
+      -6.511111276314361
+    ],
+    "quantum_signature": "25efe533da022157",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:14_77_132_13",
+    "eprom_translation": "EPROM:14_28_8"
+  },
+  {
+    "particle_id": "particle_28_1778587493",
+    "name": "SuperMesonExoticX-29",
+    "mass": 138628334583.70038,
+    "charge": -1.3407369359014814,
+    "spin": 174358.7178008771,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 3,
+        "top_quark": 1
+      },
+      "binding_energy": 2258975696.4662433,
+      "stability_factor": 0.5644457572755954,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 3,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.EXOTIC_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.806922",
+    "field_coordinates": [
+      2.868829093930902,
+      -7.490185001874852,
+      -9.26898876615801,
+      -1.5925888662984669,
+      -8.763157276246915,
+      -1.4514887868016846,
+      -9.497221340916397,
+      9.159462215042538,
+      -0.8219731624705382,
+      -5.043445133535394,
+      2.7048956311147876
+    ],
+    "quantum_signature": "4606707fd433efe9",
+    "anomaly_score": 0.9999999999999999,
+    "erno_translation": "ERNO:38_27_81_83",
+    "eprom_translation": "EPROM:33_13_17"
+  },
+  {
+    "particle_id": "particle_29_1778587493",
+    "name": "SuperHadronStrangeX-30",
+    "mass": 368180585500.25946,
+    "charge": 0.2795436898342166,
+    "spin": 186440.7508750595,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 20927624530.877888,
+      "stability_factor": 0.6545022062754565,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.806992",
+    "field_coordinates": [
+      4.381120298860404,
+      8.50706358924025,
+      -6.615726849566395,
+      4.3303472076028875,
+      4.200101040184432,
+      6.45343412885693,
+      -5.902778563957356,
+      3.39040876649673,
+      7.062182498108076,
+      8.318374459219115,
+      -6.74653178478442
+    ],
+    "quantum_signature": "d566842e2c9a665e",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:115_129_105_132",
+    "eprom_translation": "EPROM:14_13_35"
+  },
+  {
+    "particle_id": "particle_30_1778587493",
+    "name": "SuperBaryonStrangeX-31",
+    "mass": 36675824498.520546,
+    "charge": -0.1179012978576749,
+    "spin": 185962.4733791822,
+    "composition": {
+      "quark_content": {
+        "down": 3,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 630084194.4201927,
+      "stability_factor": 0.9380111298951103,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.807062",
+    "field_coordinates": [
+      5.29905033345462,
+      -3.7077863771113995,
+      5.949412864189053,
+      0.7495556150558063,
+      -2.504271514218866,
+      4.663902397489519,
+      6.718681272092873,
+      -6.822892252869703,
+      -8.438730754795325,
+      4.984541999712988,
+      6.808695950881486
+    ],
+    "quantum_signature": "7f020625d2d0dd94",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:41_79_26_54",
+    "eprom_translation": "EPROM:22_11_18"
+  },
+  {
+    "particle_id": "particle_31_1778587493",
+    "name": "SuperMesonExoticX-32",
+    "mass": 570806708264.1489,
+    "charge": -0.6121500250675485,
+    "spin": 95244.08462837983,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 1,
+        "top_quark": 1
+      },
+      "binding_energy": 38055539683.58991,
+      "stability_factor": 0.5712733326098568,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 1,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.EXOTIC_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.807137",
+    "field_coordinates": [
+      1.394673905317923,
+      -6.783233083309055,
+      -8.02011213902536,
+      -0.8336784774400776,
+      -6.191457678314933,
+      -4.075369508340483,
+      0.3149167043208614,
+      -3.5720859412399353,
+      3.1153984623262225,
+      -3.168526379174372,
+      5.000730267859147
+    ],
+    "quantum_signature": "8006381da0d5eba9",
+    "anomaly_score": 0.9999999999999999,
+    "erno_translation": "ERNO:120_36_109_115",
+    "eprom_translation": "EPROM:4_40_40"
+  },
+  {
+    "particle_id": "particle_32_1778587493",
+    "name": "SuperBaryonStrangeX-33",
+    "mass": 218933603103.56583,
+    "charge": 1.2733841415092584,
+    "spin": 241045.6544582759,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 5817009682.77752,
+      "stability_factor": 0.5931763181581363,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.807212",
+    "field_coordinates": [
+      -7.637110434480492,
+      -0.03853160754322715,
+      1.2370005359458958,
+      -2.2892561849173365,
+      6.071138181347532,
+      -0.3338342844652047,
+      9.273005019634294,
+      3.84260685852416,
+      -1.5718777600818754,
+      3.4263685406714757,
+      5.642393125843361
+    ],
+    "quantum_signature": "774ed4ab47d776ea",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:111_73_94_69",
+    "eprom_translation": "EPROM:20_1_10"
+  },
+  {
+    "particle_id": "particle_33_1778587493",
+    "name": "SuperHadronStrangeX-34",
+    "mass": 292954454950.3321,
+    "charge": -1.2514581423840287,
+    "spin": 3026.6880213679665,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 25467990875.89328,
+      "stability_factor": 0.5971298574614213,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.807280",
+    "field_coordinates": [
+      0.2944068900545904,
+      4.424145703996466,
+      -2.58985201812229,
+      -6.093631318398618,
+      -2.6704479837435198,
+      -5.970286011429291,
+      4.161707475156399,
+      9.201619506568438,
+      -1.3122177555938723,
+      2.446276111921833,
+      5.35675295344274
+    ],
+    "quantum_signature": "f726fafab1df9055",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:83_18_114_35",
+    "eprom_translation": "EPROM:34_16_10"
+  },
+  {
+    "particle_id": "particle_34_1778587493",
+    "name": "SuperHadronStrangeX-35",
+    "mass": 202645922820.3385,
+    "charge": -0.4375937299087311,
+    "spin": 150481.75928299024,
+    "composition": {
+      "quark_content": {
+        "down": 3,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 7241189731.578358,
+      "stability_factor": 0.7746475818256037,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.807347",
+    "field_coordinates": [
+      -3.359265004290382,
+      -4.15227653035976,
+      -0.1689275625716018,
+      -9.388708920595946,
+      3.914694700727823,
+      -5.022980795127787,
+      -4.667622690899968,
+      3.4889698768955153,
+      -9.82758574472382,
+      -2.9982578341765365,
+      -6.9428388388492195
+    ],
+    "quantum_signature": "d5bded86b836884d",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:9_90_62_63",
+    "eprom_translation": "EPROM:35_16_36"
+  },
+  {
+    "particle_id": "particle_35_1778587493",
+    "name": "SuperMesonExoticX-36",
+    "mass": 66769761535.45325,
+    "charge": -0.501222571791556,
+    "spin": 50476.26086387378,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 1,
+        "top_quark": 1
+      },
+      "binding_energy": 1088026261.1563532,
+      "stability_factor": 0.5644457572755954,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 1,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.EXOTIC_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.807417",
+    "field_coordinates": [
+      2.868829093930902,
+      -7.490185001874852,
+      -9.26898876615801,
+      -1.5925888662984669,
+      -8.763157276246915,
+      -1.4514887868016846,
+      -9.497221340916397,
+      9.159462215042538,
+      -0.8219731624705382,
+      -5.043445133535394,
+      2.7048956311147876
+    ],
+    "quantum_signature": "dd9ff51199a3a735",
+    "anomaly_score": 0.9999999999999999,
+    "erno_translation": "ERNO:44_67_115_111",
+    "eprom_translation": "EPROM:33_13_17"
+  },
+  {
+    "particle_id": "particle_36_1778587493",
+    "name": "SuperBaryonStrangeX-37",
+    "mass": 184495431283.60046,
+    "charge": 0.021406121003930093,
+    "spin": 168095.59827448262,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 6272062854.292452,
+      "stability_factor": 0.9786708027739884,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.807486",
+    "field_coordinates": [
+      6.4684265695180265,
+      -2.487423445826023,
+      -3.3663399967303276,
+      -6.850871433383987,
+      -5.700108112534803,
+      -0.291924417218139,
+      -2.293494941678775,
+      3.839178951111945,
+      -9.359686883212428,
+      5.388391783830649,
+      8.369175466998556
+    ],
+    "quantum_signature": "ac09408b9c7cd669",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:4_90_48_2",
+    "eprom_translation": "EPROM:19_13_4"
+  },
+  {
+    "particle_id": "particle_37_1778587493",
+    "name": "SuperBaryonStrangeX-38",
+    "mass": 160351215917.2599,
+    "charge": 0.08589525571122028,
+    "spin": 64504.62181225446,
+    "composition": {
+      "quark_content": {
+        "up": 3,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 2754805599.7923293,
+      "stability_factor": 0.9380111298951103,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.807612",
+    "field_coordinates": [
+      5.29905033345462,
+      -3.7077863771113995,
+      5.949412864189053,
+      0.7495556150558063,
+      -2.504271514218866,
+      4.663902397489519,
+      6.718681272092873,
+      -6.822892252869703,
+      -8.438730754795325,
+      4.984541999712988,
+      6.808695950881486
+    ],
+    "quantum_signature": "ee3ba76da363b7a3",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:118_89_65_61",
+    "eprom_translation": "EPROM:22_11_18"
+  },
+  {
+    "particle_id": "particle_38_1778587493",
+    "name": "SuperMesonStrangeX-39",
+    "mass": 207555346924.51727,
+    "charge": -0.19209289102205543,
+    "spin": 359959.25721067865,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 6878112861.087082,
+      "stability_factor": 0.8125155025644175,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.807774",
+    "field_coordinates": [
+      -5.242809237680335,
+      -8.298941401359354,
+      5.28482372305133,
+      -9.247468228501958,
+      5.693972439243192,
+      3.4722646448687033,
+      3.155737798285543,
+      -5.119675864030011,
+      -9.793013162951688,
+      7.525894580058409,
+      6.72075042908617
+    ],
+    "quantum_signature": "8dc22e1deb434646",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:116_43_130_48",
+    "eprom_translation": "EPROM:22_41_10"
+  },
+  {
+    "particle_id": "particle_39_1778587493",
+    "name": "SuperBaryonStrangeX-40",
+    "mass": 50159048209.73975,
+    "charge": 0.10677464290418066,
+    "spin": 10888.44761089021,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 4667864865.111628,
+      "stability_factor": 0.9174971518308711,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.807857",
+    "field_coordinates": [
+      -0.8939616394432797,
+      7.249266016603862,
+      -1.4110539140423288,
+      -9.271535264523143,
+      9.075726041438323,
+      0.30865263389179276,
+      9.482841430253973,
+      0.31298435646655065,
+      -4.205573354734766,
+      -9.440175375255004,
+      6.592860536475563
+    ],
+    "quantum_signature": "377a9bc51fef884a",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:128_31_26_62",
+    "eprom_translation": "EPROM:19_17_8"
+  },
+  {
+    "particle_id": "particle_40_1778587493",
+    "name": "SuperMesonStrangeX-41",
+    "mass": 274827341975.3689,
+    "charge": -0.46622467127089073,
+    "spin": 11550.781475983229,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 14750656549.11724,
+      "stability_factor": 0.8509479470184922,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.807935",
+    "field_coordinates": [
+      5.596637782212738,
+      8.837461960129694,
+      0.2662096275547299,
+      -4.119479217889312,
+      5.2135121858345475,
+      1.7782534792530882,
+      3.4209701448923866,
+      -1.3524960630195704,
+      -9.088892684278541,
+      -7.47948810234929,
+      -3.7398792447024887
+    ],
+    "quantum_signature": "4609b3fb316a63b9",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:135_121_7_75",
+    "eprom_translation": "EPROM:5_31_21"
+  },
+  {
+    "particle_id": "particle_41_1778587493",
+    "name": "SuperMesonStrangeX-42",
+    "mass": 100059534293.0139,
+    "charge": -0.04203070244529082,
+    "spin": 27149.686197524155,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 9311667609.655684,
+      "stability_factor": 0.9174971518308711,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.808009",
+    "field_coordinates": [
+      -0.8939616394432797,
+      7.249266016603862,
+      -1.4110539140423288,
+      -9.271535264523143,
+      9.075726041438323,
+      0.30865263389179276,
+      9.482841430253973,
+      0.31298435646655065,
+      -4.205573354734766,
+      -9.440175375255004,
+      6.592860536475563
+    ],
+    "quantum_signature": "b215fc0d3139def5",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:88_14_126_97",
+    "eprom_translation": "EPROM:19_17_8"
+  },
+  {
+    "particle_id": "particle_42_1778587493",
+    "name": "SuperBaryonX-43",
+    "mass": 84077813822.28885,
+    "charge": 2.3040898559265384,
+    "spin": 1103.4837142169172,
+    "composition": {
+      "quark_content": {
+        "up": 3,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 3,
+        "top_quark": 1
+      },
+      "binding_energy": 6324634454.581116,
+      "stability_factor": 0.5363567275222954,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 3,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.808084",
+    "field_coordinates": [
+      -3.950278753810399,
+      -8.910335913416558,
+      1.9165417374298155,
+      -4.255540559203981,
+      8.012243570189664,
+      9.286705968360295,
+      8.99614311955186,
+      -6.907959482270362,
+      -5.348824423414873,
+      4.045375967671381,
+      -8.589720846666552
+    ],
+    "quantum_signature": "c4ede80352515b98",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:22_51_70_9",
+    "eprom_translation": "EPROM:28_4_17"
+  },
+  {
+    "particle_id": "particle_43_1778587493",
+    "name": "SuperMesonStrangeX-44",
+    "mass": 52584042747.509,
+    "charge": -0.08776099488179347,
+    "spin": 1494.5485364130254,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 631505502.7410538,
+      "stability_factor": 0.9456862326396408,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.808152",
+    "field_coordinates": [
+      -7.518382289324743,
+      7.077366379589154,
+      0.9723662638152781,
+      -8.820851145016665,
+      0.9181785229514556,
+      -7.2301989360004875,
+      7.372872788977052,
+      5.136098938745189,
+      7.17151164243322,
+      3.995612140730678,
+      -7.338318012668054
+    ],
+    "quantum_signature": "ecf348ad2c6c1335",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:121_9_120_118",
+    "eprom_translation": "EPROM:17_39_8"
+  },
+  {
+    "particle_id": "particle_44_1778587493",
+    "name": "SuperHadronStrangeX-45",
+    "mass": 108992723566.86563,
+    "charge": 0.8955117704629937,
+    "spin": 151054.24263225085,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 6195217469.997538,
+      "stability_factor": 0.6545022062754565,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.808231",
+    "field_coordinates": [
+      4.381120298860404,
+      8.50706358924025,
+      -6.615726849566395,
+      4.3303472076028875,
+      4.200101040184432,
+      6.45343412885693,
+      -5.902778563957356,
+      3.39040876649673,
+      7.062182498108076,
+      8.318374459219115,
+      -6.74653178478442
+    ],
+    "quantum_signature": "0c07a8a854e7312b",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:57_101_30_129",
+    "eprom_translation": "EPROM:14_13_35"
+  },
+  {
+    "particle_id": "particle_45_1778587493",
+    "name": "SuperHadronX-46",
+    "mass": 69947306855.10355,
+    "charge": -0.10042598829311083,
+    "spin": 118527.15272299532,
+    "composition": {
+      "quark_content": {
+        "down": 3,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 3,
+        "top_quark": 1
+      },
+      "binding_energy": 3011776492.2503667,
+      "stability_factor": 0.5516451831635754,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 3,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.808344",
+    "field_coordinates": [
+      3.265457442842937,
+      1.5439886013714226,
+      -2.2247124312578475,
+      4.392880897614624,
+      -6.202712004052293,
+      3.7899945226792866,
+      5.550941955342834,
+      9.912364656325273,
+      9.056527717074424,
+      -7.917716991425916,
+      -6.477669019041937
+    ],
+    "quantum_signature": "26de7cb675e80605",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:34_52_43_73",
+    "eprom_translation": "EPROM:17_8_39"
+  },
+  {
+    "particle_id": "particle_46_1778587493",
+    "name": "SuperBaryonX-47",
+    "mass": 152020568532.91757,
+    "charge": 2.2252017045093724,
+    "spin": 275824.4574769923,
+    "composition": {
+      "quark_content": {
+        "up": 3,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 3,
+        "top_quark": 1
+      },
+      "binding_energy": 10570845594.458704,
+      "stability_factor": 0.546761554445459,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 3,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.808424",
+    "field_coordinates": [
+      6.838190911002794,
+      9.47346607046822,
+      -5.464190847884607,
+      -1.8424303721934,
+      0.7620233991572469,
+      -3.2432837223576882,
+      1.6321890627771225,
+      -8.794170217057228,
+      -7.2185774521872474,
+      7.052485192995817,
+      -7.582985576027001
+    ],
+    "quantum_signature": "5c2ceaa31d6f9033",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:7_47_11_107",
+    "eprom_translation": "EPROM:34_34_37"
+  },
+  {
+    "particle_id": "particle_47_1778587493",
+    "name": "SuperHadronStrangeX-48",
+    "mass": 420577787274.3183,
+    "charge": 0.6633889883848444,
+    "spin": 61137.365721768714,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 32777682506.042233,
+      "stability_factor": 0.6404088840227435,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.808495",
+    "field_coordinates": [
+      -2.6001485513375755,
+      1.2145557227123422,
+      -0.38378070158952937,
+      3.6620465254656054,
+      4.320404276690173,
+      2.115216966001226,
+      -2.097693061484902,
+      0.6950618324873048,
+      -1.1154567643141853,
+      -4.668833695709451,
+      7.697899761504345
+    ],
+    "quantum_signature": "8d0c65c0ad755c8b",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:24_106_3_89",
+    "eprom_translation": "EPROM:17_25_19"
+  },
+  {
+    "particle_id": "particle_48_1778587493",
+    "name": "SuperBaryonStrangeX-49",
+    "mass": 732992927259.9673,
+    "charge": 0.29913076167580854,
+    "spin": 100774.39929291852,
+    "composition": {
+      "quark_content": {
+        "up": 3,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 67771182527.59041,
+      "stability_factor": 0.81682533777951,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.808564",
+    "field_coordinates": [
+      -4.354449245088691,
+      6.628609495241317,
+      -8.718457679709019,
+      2.442732788549174,
+      -6.921986464068475,
+      -1.007475395079835,
+      2.484103616156027,
+      4.884462731128032,
+      -1.6507436494671435,
+      -4.160425035218543,
+      -8.522084048027619
+    ],
+    "quantum_signature": "b990b1badad0423b",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:102_107_45_57",
+    "eprom_translation": "EPROM:37_19_40"
+  },
+  {
+    "particle_id": "particle_49_1778587493",
+    "name": "SuperBaryonStrangeX-50",
+    "mass": 45268564670.87987,
+    "charge": -0.02721018263583947,
+    "spin": 18933.697791254584,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 4212750242.7409,
+      "stability_factor": 0.9174971518308711,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.808641",
+    "field_coordinates": [
+      -0.8939616394432797,
+      7.249266016603862,
+      -1.4110539140423288,
+      -9.271535264523143,
+      9.075726041438323,
+      0.30865263389179276,
+      9.482841430253973,
+      0.31298435646655065,
+      -4.205573354734766,
+      -9.440175375255004,
+      6.592860536475563
+    ],
+    "quantum_signature": "c65cdb026f042695",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:8_14_18_27",
+    "eprom_translation": "EPROM:19_17_8"
+  },
+  {
+    "particle_id": "particle_50_1778587493",
+    "name": "SuperBaryonStrangeX-51",
+    "mass": 226036286806.94952,
+    "charge": -0.21603921349114388,
+    "spin": 25732.558895252823,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 12131921119.500168,
+      "stability_factor": 0.8509479470184922,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.808715",
+    "field_coordinates": [
+      5.596637782212738,
+      8.837461960129694,
+      0.2662096275547299,
+      -4.119479217889312,
+      5.2135121858345475,
+      1.7782534792530882,
+      3.4209701448923866,
+      -1.3524960630195704,
+      -9.088892684278541,
+      -7.47948810234929,
+      -3.7398792447024887
+    ],
+    "quantum_signature": "2697556b36ac965d",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:117_104_23_30",
+    "eprom_translation": "EPROM:5_31_21"
+  },
+  {
+    "particle_id": "particle_51_1778587493",
+    "name": "SuperBaryonStrangeX-52",
+    "mass": 84394085610.08748,
+    "charge": 0.21537157626088543,
+    "spin": 76077.15112598856,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 1081674347.7546983,
+      "stability_factor": 0.8615520576475022,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.808784",
+    "field_coordinates": [
+      -7.2278256234459075,
+      3.177840820354165,
+      -9.351802816715782,
+      0.3774492998853347,
+      8.206435732974654,
+      -1.4042670619400628,
+      4.406341772851999,
+      5.377274358004364,
+      -2.375366098650078,
+      9.786650526474318,
+      0.7535140380945666
+    ],
+    "quantum_signature": "ced406a85e029233",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:28_9_19_27",
+    "eprom_translation": "EPROM:12_3_34"
+  },
+  {
+    "particle_id": "particle_52_1778587493",
+    "name": "SuperBaryonStrangeX-53",
+    "mass": 501797770702.4021,
+    "charge": 0.8545392018802875,
+    "spin": 47715.1364740577,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 28392775057.6852,
+      "stability_factor": 0.6673683248674079,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.808857",
+    "field_coordinates": [
+      -1.475359367481344,
+      -6.607097063691021,
+      3.5948028411445883,
+      -9.212273638841982,
+      4.871807924531277,
+      0.26003388184932597,
+      -4.489707233008751,
+      6.434252239100292,
+      -3.8522791059149935,
+      7.8715366374906495,
+      -4.99079653770623
+    ],
+    "quantum_signature": "d8b7e740a292497d",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:67_100_34_59",
+    "eprom_translation": "EPROM:15_4_6"
+  },
+  {
+    "particle_id": "particle_53_1778587493",
+    "name": "SuperBaryonStrangeX-54",
+    "mass": 115148096277.04613,
+    "charge": 0.05330139100960171,
+    "spin": 267409.2297806174,
+    "composition": {
+      "quark_content": {
+        "up": 3,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 3219256745.8878984,
+      "stability_factor": 0.9561910561800572,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.808991",
+    "field_coordinates": [
+      -5.352849675160818,
+      6.883974207630924,
+      2.3469104301156136,
+      -1.114652437050843,
+      -5.051260401995828,
+      -5.021383955591641,
+      0.07115038828220399,
+      1.2975356319293052,
+      -8.256830747383791,
+      3.9109456796161,
+      -9.311974096007276
+    ],
+    "quantum_signature": "1b77f18f8a1ec5fb",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:107_14_20_22",
+    "eprom_translation": "EPROM:35_19_29"
+  },
+  {
+    "particle_id": "particle_54_1778587493",
+    "name": "SuperHadronStrangeX-55",
+    "mass": 609629983635.0321,
+    "charge": -0.22713723727832538,
+    "spin": 81435.74604897725,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 58469091873.29582,
+      "stability_factor": 0.8178383211003234,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.809155",
+    "field_coordinates": [
+      1.388570562044924,
+      1.332469355776615,
+      7.712745777582967,
+      0.6379232984267311,
+      -4.749111741931342,
+      7.599470550467846,
+      8.978499387010476,
+      6.435862456708104,
+      6.239070817855929,
+      -4.9972024030699425,
+      -8.407401600647793
+    ],
+    "quantum_signature": "daedd6d49a4fa7cb",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:79_28_97_89",
+    "eprom_translation": "EPROM:28_2_6"
+  },
+  {
+    "particle_id": "particle_55_1778587493",
+    "name": "SuperMesonStrangeX-56",
+    "mass": 187033396163.05853,
+    "charge": -0.24312588137546964,
+    "spin": 55789.10338608816,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 6683304005.868891,
+      "stability_factor": 0.7746475818256037,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.809251",
+    "field_coordinates": [
+      -3.359265004290382,
+      -4.15227653035976,
+      -0.1689275625716018,
+      -9.388708920595946,
+      3.914694700727823,
+      -5.022980795127787,
+      -4.667622690899968,
+      3.4889698768955153,
+      -9.82758574472382,
+      -2.9982578341765365,
+      -6.9428388388492195
+    ],
+    "quantum_signature": "2fd10bc884d4bda9",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:101_99_119_85",
+    "eprom_translation": "EPROM:35_16_36"
+  },
+  {
+    "particle_id": "particle_56_1778587493",
+    "name": "SuperMesonStrangeX-57",
+    "mass": 22785487338.1684,
+    "charge": -0.1157976955681267,
+    "spin": 9993.026977670264,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 932371570.7677678,
+      "stability_factor": 0.6650247935161954,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.809384",
+    "field_coordinates": [
+      5.266288773385606,
+      -1.3254091783988375,
+      3.249659580054537,
+      7.620379541562759,
+      1.2752689733774218,
+      7.513057365228427,
+      7.898908640983361,
+      8.07092959665981,
+      -8.422733509658336,
+      -8.187754895760776,
+      3.1670249427783297
+    ],
+    "quantum_signature": "4033c00e733f8866",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:38_4_78_36",
+    "eprom_translation": "EPROM:27_41_35"
+  },
+  {
+    "particle_id": "particle_57_1778587493",
+    "name": "SuperHadronStrangeX-58",
+    "mass": 195634309587.7186,
+    "charge": 1.0971130435369847,
+    "spin": 219279.55892899452,
+    "composition": {
+      "quark_content": {
+        "up": 3,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 5197953429.821022,
+      "stability_factor": 0.5931763181581363,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.809503",
+    "field_coordinates": [
+      -7.637110434480492,
+      -0.03853160754322715,
+      1.2370005359458958,
+      -2.2892561849173365,
+      6.071138181347532,
+      -0.3338342844652047,
+      9.273005019634294,
+      3.84260685852416,
+      -1.5718777600818754,
+      3.4263685406714757,
+      5.642393125843361
+    ],
+    "quantum_signature": "d9f879c2b2e71e91",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:124_104_87_21",
+    "eprom_translation": "EPROM:20_1_10"
+  },
+  {
+    "particle_id": "particle_58_1778587493",
+    "name": "SuperHadronStrangeX-59",
+    "mass": 213549841239.31393,
+    "charge": 0.044122903183879056,
+    "spin": 113376.50567388075,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 7259789673.156034,
+      "stability_factor": 0.9786708027739884,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.809609",
+    "field_coordinates": [
+      6.4684265695180265,
+      -2.487423445826023,
+      -3.3663399967303276,
+      -6.850871433383987,
+      -5.700108112534803,
+      -0.291924417218139,
+      -2.293494941678775,
+      3.839178951111945,
+      -9.359686883212428,
+      5.388391783830649,
+      8.369175466998556
+    ],
+    "quantum_signature": "daec89fd4b458376",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:47_37_106_14",
+    "eprom_translation": "EPROM:19_13_4"
+  },
+  {
+    "particle_id": "particle_59_1778587493",
+    "name": "SuperMesonExoticX-60",
+    "mass": 229343506718.18344,
+    "charge": -0.9099754736797314,
+    "spin": 208747.1435571443,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 2,
+        "top_quark": 1
+      },
+      "binding_energy": 12675959089.346836,
+      "stability_factor": 0.559722895739707,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 2,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.EXOTIC_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.809701",
+    "field_coordinates": [
+      -8.146782008719462,
+      -1.7853408116501939,
+      -1.4035251936934365,
+      2.160030254644237,
+      -4.521036820640814,
+      0.2634581492060022,
+      -8.986083875333833,
+      -0.892881191998292,
+      -4.625195672931444,
+      1.9931454619561961,
+      3.690401551287426
+    ],
+    "quantum_signature": "6d0c01cf45eb4c5a",
+    "anomaly_score": 0.9999999999999999,
+    "erno_translation": "ERNO:6_6_111_73",
+    "eprom_translation": "EPROM:36_15_6"
+  },
+  {
+    "particle_id": "particle_60_1778587493",
+    "name": "SuperHadronStrangeX-61",
+    "mass": 57056914871.256035,
+    "charge": -1.093394931334526,
+    "spin": 57492.07709169738,
+    "composition": {
+      "quark_content": {
+        "down": 3,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 1084520880.6703262,
+      "stability_factor": 0.6266800930632854,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.809776",
+    "field_coordinates": [
+      -7.3859112206403,
+      -8.112843974632584,
+      -1.9517426099666135,
+      5.257970457496626,
+      -5.9582693754154175,
+      9.40797431646596,
+      9.23561605193385,
+      -7.764884588612686,
+      -9.445988643380645,
+      -0.2270666626280189,
+      -6.511111276314361
+    ],
+    "quantum_signature": "6626e60b44d05447",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:9_47_34_125",
+    "eprom_translation": "EPROM:14_28_8"
+  },
+  {
+    "particle_id": "particle_61_1778587493",
+    "name": "SuperMesonStrangeX-62",
+    "mass": 199816781467.3591,
+    "charge": -0.6440343844905853,
+    "spin": 18126.120854032095,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 4314002501.702134,
+      "stability_factor": 0.7898501304867994,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.809847",
+    "field_coordinates": [
+      -0.4851056215401641,
+      0.23292648330061994,
+      9.713580654612631,
+      6.139734229566727,
+      9.35670576152139,
+      -1.3615453830672042,
+      5.994913735891764,
+      2.5745971636613767,
+      -5.036950271309138,
+      0.16614348750632502,
+      -2.2610456740545004
+    ],
+    "quantum_signature": "91c51b831626fcac",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:116_121_56_33",
+    "eprom_translation": "EPROM:11_12_18"
+  },
+  {
+    "particle_id": "particle_62_1778587493",
+    "name": "SuperBaryonStrangeX-63",
+    "mass": 105737754797.81497,
+    "charge": 0.019016732599622554,
+    "spin": 98449.55512790586,
+    "composition": {
+      "quark_content": {
+        "up": 3,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 4598553959.143638,
+      "stability_factor": 0.8199924525318446,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.809921",
+    "field_coordinates": [
+      5.167362866926801,
+      7.637238217171792,
+      6.436958096798513,
+      -7.198253985085503,
+      0.1875999326790101,
+      4.067668024082536,
+      1.9571007532613791,
+      6.395519553215106,
+      8.455251858257668,
+      -8.39930141426542,
+      -5.826036356321207
+    ],
+    "quantum_signature": "455c2bee176378c2",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:62_120_18_23",
+    "eprom_translation": "EPROM:34_18_14"
+  },
+  {
+    "particle_id": "particle_63_1778587493",
+    "name": "SuperHadronExoticX-64",
+    "mass": 413274459859.57367,
+    "charge": -0.921692018572405,
+    "spin": 29213.006867627093,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 3,
+        "top_quark": 1
+      },
+      "binding_energy": 27552904301.401657,
+      "stability_factor": 0.5712733326098568,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 3,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.EXOTIC_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.809992",
+    "field_coordinates": [
+      1.394673905317923,
+      -6.783233083309055,
+      -8.02011213902536,
+      -0.8336784774400776,
+      -6.191457678314933,
+      -4.075369508340483,
+      0.3149167043208614,
+      -3.5720859412399353,
+      3.1153984623262225,
+      -3.168526379174372,
+      5.000730267859147
+    ],
+    "quantum_signature": "4ec3853723377622",
+    "anomaly_score": 0.9999999999999999,
+    "erno_translation": "ERNO:30_113_31_17",
+    "eprom_translation": "EPROM:4_40_40"
+  },
+  {
+    "particle_id": "particle_64_1778587493",
+    "name": "SuperMesonExoticX-65",
+    "mass": 41090933687.247345,
+    "charge": 0.2680912264858229,
+    "spin": 158229.2844093057,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 3,
+        "top_quark": 1
+      },
+      "binding_energy": 2271121610.6181316,
+      "stability_factor": 0.559722895739707,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 3,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.EXOTIC_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.810077",
+    "field_coordinates": [
+      -8.146782008719462,
+      -1.7853408116501939,
+      -1.4035251936934365,
+      2.160030254644237,
+      -4.521036820640814,
+      0.2634581492060022,
+      -8.986083875333833,
+      -0.892881191998292,
+      -4.625195672931444,
+      1.9931454619561961,
+      3.690401551287426
+    ],
+    "quantum_signature": "dc1fad567fc6fdcb",
+    "anomaly_score": 0.9999999999999999,
+    "erno_translation": "ERNO:53_11_105_5",
+    "eprom_translation": "EPROM:36_15_6"
+  },
+  {
+    "particle_id": "particle_65_1778587493",
+    "name": "SuperHadronX-66",
+    "mass": 502301151739.3182,
+    "charge": -1.5229572198598622,
+    "spin": 11461.87069553498,
+    "composition": {
+      "quark_content": {
+        "down": 3,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 3,
+        "top_quark": 1
+      },
+      "binding_energy": 27209579976.825752,
+      "stability_factor": 0.5302891581998701,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 3,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.810150",
+    "field_coordinates": [
+      -2.692700618462382,
+      8.863914109137003,
+      9.076517783991108,
+      9.589196384198356,
+      -9.264092188936623,
+      6.401563854141294,
+      8.476761964170638,
+      -7.48279572107921,
+      -9.018081459013448,
+      0.7856177935474236,
+      -3.9164778890182594
+    ],
+    "quantum_signature": "314dcf89b5fc0532",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:59_55_30_48",
+    "eprom_translation": "EPROM:17_31_41"
+  },
+  {
+    "particle_id": "particle_66_1778587493",
+    "name": "SuperHadronStrangeX-67",
+    "mass": 196458286941.11694,
+    "charge": 0.5471299606939064,
+    "spin": 233918.39492921435,
+    "composition": {
+      "quark_content": {
+        "up": 3,
+        "down": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 4688536748.242535,
+      "stability_factor": 0.713129277162451,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.810219",
+    "field_coordinates": [
+      -5.975013894558483,
+      -8.670633548190157,
+      8.438007424370532,
+      -2.730418114354034,
+      7.612874210493054,
+      -8.232914217726716,
+      8.599787767670858,
+      8.581939551199358,
+      9.482094070135688,
+      9.690489096458617,
+      1.6945889604921849
+    ],
+    "quantum_signature": "9a1b1fc47a7e3b6b",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:25_131_42_45",
+    "eprom_translation": "EPROM:40_31_12"
+  },
+  {
+    "particle_id": "particle_67_1778587493",
+    "name": "SuperHadronStrangeX-68",
+    "mass": 65521040920.045166,
+    "charge": -0.1810777071578691,
+    "spin": 113803.48041909272,
+    "composition": {
+      "quark_content": {
+        "down": 3,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 839779573.2847835,
+      "stability_factor": 0.8615520576475022,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.810291",
+    "field_coordinates": [
+      -7.2278256234459075,
+      3.177840820354165,
+      -9.351802816715782,
+      0.3774492998853347,
+      8.206435732974654,
+      -1.4042670619400628,
+      4.406341772851999,
+      5.377274358004364,
+      -2.375366098650078,
+      9.786650526474318,
+      0.7535140380945666
+    ],
+    "quantum_signature": "d011d9cf0ac048d0",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:95_129_123_102",
+    "eprom_translation": "EPROM:12_3_34"
+  },
+  {
+    "particle_id": "particle_68_1778587493",
+    "name": "SuperMesonStrangeX-69",
+    "mass": 93592965087.7438,
+    "charge": -1.5255689243804438,
+    "spin": 236487.32847887566,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 2486741077.831359,
+      "stability_factor": 0.5931763181581363,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.810359",
+    "field_coordinates": [
+      -7.637110434480492,
+      -0.03853160754322715,
+      1.2370005359458958,
+      -2.2892561849173365,
+      6.071138181347532,
+      -0.3338342844652047,
+      9.273005019634294,
+      3.84260685852416,
+      -1.5718777600818754,
+      3.4263685406714757,
+      5.642393125843361
+    ],
+    "quantum_signature": "c1eda0d361cbe3a1",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:18_34_19_126",
+    "eprom_translation": "EPROM:20_1_10"
+  },
+  {
+    "particle_id": "particle_69_1778587493",
+    "name": "SuperHadronStrangeX-70",
+    "mass": 80483329850.82372,
+    "charge": 0.3084360598251693,
+    "spin": 53198.83241967386,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 6996816998.907919,
+      "stability_factor": 0.5971298574614213,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.810431",
+    "field_coordinates": [
+      0.2944068900545904,
+      4.424145703996466,
+      -2.58985201812229,
+      -6.093631318398618,
+      -2.6704479837435198,
+      -5.970286011429291,
+      4.161707475156399,
+      9.201619506568438,
+      -1.3122177555938723,
+      2.446276111921833,
+      5.35675295344274
+    ],
+    "quantum_signature": "9f1944377c5eb929",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:72_135_39_104",
+    "eprom_translation": "EPROM:34_16_10"
+  },
+  {
+    "particle_id": "particle_70_1778587493",
+    "name": "SuperHadronStrangeX-71",
+    "mass": 409052439131.447,
+    "charge": -0.098909251745962,
+    "spin": 50433.73553323883,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 37820238756.412094,
+      "stability_factor": 0.81682533777951,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.810506",
+    "field_coordinates": [
+      -4.354449245088691,
+      6.628609495241317,
+      -8.718457679709019,
+      2.442732788549174,
+      -6.921986464068475,
+      -1.007475395079835,
+      2.484103616156027,
+      4.884462731128032,
+      -1.6507436494671435,
+      -4.160425035218543,
+      -8.522084048027619
+    ],
+    "quantum_signature": "71cc0dea9213e547",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:41_86_61_133",
+    "eprom_translation": "EPROM:37_19_40"
+  },
+  {
+    "particle_id": "particle_71_1778587493",
+    "name": "SuperHadronStrangeX-72",
+    "mass": 208463916383.02676,
+    "charge": 0.7448538484768792,
+    "spin": 78736.9906864702,
+    "composition": {
+      "quark_content": {
+        "up": 3,
+        "down": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 4500692335.182611,
+      "stability_factor": 0.7898501304867994,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.810585",
+    "field_coordinates": [
+      -0.4851056215401641,
+      0.23292648330061994,
+      9.713580654612631,
+      6.139734229566727,
+      9.35670576152139,
+      -1.3615453830672042,
+      5.994913735891764,
+      2.5745971636613767,
+      -5.036950271309138,
+      0.16614348750632502,
+      -2.2610456740545004
+    ],
+    "quantum_signature": "7490a6486ccda3f7",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:112_15_122_4",
+    "eprom_translation": "EPROM:11_12_18"
+  },
+  {
+    "particle_id": "particle_72_1778587493",
+    "name": "SuperMesonStrangeX-73",
+    "mass": 192381942482.7595,
+    "charge": -0.37400268051237223,
+    "spin": 85872.82016197135,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 8632975891.525274,
+      "stability_factor": 0.739691252905079,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.810660",
+    "field_coordinates": [
+      7.811062624130017,
+      -8.723787560690848,
+      5.030245982499542,
+      -4.304933148453518,
+      -5.277589353304705,
+      -8.262348317635333,
+      5.367211150915674,
+      -3.336686914754077,
+      8.196590372628915,
+      -5.726017109917927,
+      -3.0422617276723756
+    ],
+    "quantum_signature": "8acc30553dcaaeb3",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:36_131_103_70",
+    "eprom_translation": "EPROM:21_9_5"
+  },
+  {
+    "particle_id": "particle_73_1778587493",
+    "name": "SuperMesonX-74",
+    "mass": 29606220766.82677,
+    "charge": -1.4439451355140918,
+    "spin": 345276.1810882214,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 1,
+        "top_quark": 1
+      },
+      "binding_energy": 299209478.60072714,
+      "stability_factor": 0.535711363266543,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 1,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.810732",
+    "field_coordinates": [
+      5.555824764216762,
+      -0.22077128333371654,
+      -9.651336008058859,
+      7.791748653053727,
+      -9.82686193565113,
+      -8.874290451736824,
+      -1.8029388459527969,
+      1.4923697787951955,
+      -8.302662666410818,
+      -6.348449827983167,
+      3.769975571195463
+    ],
+    "quantum_signature": "75d1756717a09c56",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:66_36_72_53",
+    "eprom_translation": "EPROM:34_29_15"
+  },
+  {
+    "particle_id": "particle_74_1778587493",
+    "name": "SuperMesonStrangeX-75",
+    "mass": 319393257032.9025,
+    "charge": -0.024524187829870075,
+    "spin": 117051.7363547235,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 10858017292.949713,
+      "stability_factor": 0.9786708027739884,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.810801",
+    "field_coordinates": [
+      6.4684265695180265,
+      -2.487423445826023,
+      -3.3663399967303276,
+      -6.850871433383987,
+      -5.700108112534803,
+      -0.291924417218139,
+      -2.293494941678775,
+      3.839178951111945,
+      -9.359686883212428,
+      5.388391783830649,
+      8.369175466998556
+    ],
+    "quantum_signature": "ad3f230be4323e69",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:46_129_109_87",
+    "eprom_translation": "EPROM:19_13_4"
+  },
+  {
+    "particle_id": "particle_75_1778587493",
+    "name": "SuperBaryonStrangeX-76",
+    "mass": 19285769175.24504,
+    "charge": 0.25492458136368085,
+    "spin": 1143.5148527776134,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 247184641.46837533,
+      "stability_factor": 0.8615520576475022,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.810890",
+    "field_coordinates": [
+      -7.2278256234459075,
+      3.177840820354165,
+      -9.351802816715782,
+      0.3774492998853347,
+      8.206435732974654,
+      -1.4042670619400628,
+      4.406341772851999,
+      5.377274358004364,
+      -2.375366098650078,
+      9.786650526474318,
+      0.7535140380945666
+    ],
+    "quantum_signature": "d2a154adcb96bac9",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:63_26_30_68",
+    "eprom_translation": "EPROM:12_3_34"
+  },
+  {
+    "particle_id": "particle_76_1778587493",
+    "name": "SuperBaryonStrangeX-77",
+    "mass": 387099831197.1528,
+    "charge": 0.33503234235651874,
+    "spin": 321318.2781357405,
+    "composition": {
+      "quark_content": {
+        "up": 3,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 34062951044.757713,
+      "stability_factor": 0.6796359577892697,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.810963",
+    "field_coordinates": [
+      -6.929666027468406,
+      3.7232298256600576,
+      5.535152849631714,
+      -1.2571086055024736,
+      6.943576644134801,
+      4.838341430560181,
+      -8.608203039767144,
+      0.08018633320947366,
+      -0.9940734785717087,
+      6.3602796529810135,
+      9.721527078020575
+    ],
+    "quantum_signature": "d80e34c7f7c8a37d",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:92_124_135_122",
+    "eprom_translation": "EPROM:34_21_29"
+  },
+  {
+    "particle_id": "particle_77_1778587493",
+    "name": "SuperBaryonStrangeX-78",
+    "mass": 289592248831.8607,
+    "charge": -1.3604810368368325,
+    "spin": 192728.50205550494,
+    "composition": {
+      "quark_content": {
+        "down": 3,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 16385739554.04952,
+      "stability_factor": 0.6673683248674079,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.811047",
+    "field_coordinates": [
+      -1.475359367481344,
+      -6.607097063691021,
+      3.5948028411445883,
+      -9.212273638841982,
+      4.871807924531277,
+      0.26003388184932597,
+      -4.489707233008751,
+      6.434252239100292,
+      -3.8522791059149935,
+      7.8715366374906495,
+      -4.99079653770623
+    ],
+    "quantum_signature": "4beabffe0de2dfd3",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:33_131_95_4",
+    "eprom_translation": "EPROM:15_4_6"
+  },
+  {
+    "particle_id": "particle_78_1778587493",
+    "name": "SuperMesonExoticX-79",
+    "mass": 89828059986.73868,
+    "charge": -0.6235405871953714,
+    "spin": 10278.15425085686,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 1,
+        "top_quark": 1
+      },
+      "binding_energy": 1463765722.787622,
+      "stability_factor": 0.5644457572755954,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 1,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.EXOTIC_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.811124",
+    "field_coordinates": [
+      2.868829093930902,
+      -7.490185001874852,
+      -9.26898876615801,
+      -1.5925888662984669,
+      -8.763157276246915,
+      -1.4514887868016846,
+      -9.497221340916397,
+      9.159462215042538,
+      -0.8219731624705382,
+      -5.043445133535394,
+      2.7048956311147876
+    ],
+    "quantum_signature": "25720799f1e4a5b6",
+    "anomaly_score": 0.9999999999999999,
+    "erno_translation": "ERNO:32_10_105_72",
+    "eprom_translation": "EPROM:33_13_17"
+  },
+  {
+    "particle_id": "particle_79_1778587493",
+    "name": "SuperHadronX-80",
+    "mass": 42137389397.69998,
+    "charge": 1.4921706853630663,
+    "spin": 5250.132682209091,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 2,
+        "top_quark": 1
+      },
+      "binding_energy": 462064173.496823,
+      "stability_factor": 0.5422576680439763,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 2,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.811200",
+    "field_coordinates": [
+      -9.466144880396676,
+      -2.2120445958096084,
+      1.5638971120499399,
+      1.050209382184402,
+      -6.831461655104107,
+      -3.7921417393229673,
+      6.748226435470237,
+      4.139480620366784,
+      3.6393502139411265,
+      -1.0165587575375046,
+      -7.778513393109425
+    ],
+    "quantum_signature": "1c416254f71edb10",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:99_47_110_9",
+    "eprom_translation": "EPROM:9_40_27"
+  },
+  {
+    "particle_id": "particle_80_1778587493",
+    "name": "SuperMesonX-81",
+    "mass": 39421403596.942764,
+    "charge": -0.38944790512175576,
+    "spin": 35862.537198029684,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 2,
+        "top_quark": 1
+      },
+      "binding_energy": 398404703.82381415,
+      "stability_factor": 0.535711363266543,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 2,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.811273",
+    "field_coordinates": [
+      5.555824764216762,
+      -0.22077128333371654,
+      -9.651336008058859,
+      7.791748653053727,
+      -9.82686193565113,
+      -8.874290451736824,
+      -1.8029388459527969,
+      1.4923697787951955,
+      -8.302662666410818,
+      -6.348449827983167,
+      3.769975571195463
+    ],
+    "quantum_signature": "c67d51051f61c6af",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:25_21_71_71",
+    "eprom_translation": "EPROM:34_29_15"
+  },
+  {
+    "particle_id": "particle_81_1778587493",
+    "name": "SuperBaryonExoticX-82",
+    "mass": 111199835152.25478,
+    "charge": -0.8621835228317853,
+    "spin": 97722.2063745735,
+    "composition": {
+      "quark_content": {
+        "down": 3,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 1,
+        "top_quark": 1
+      },
+      "binding_energy": 7413665043.135717,
+      "stability_factor": 0.5712733326098568,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 1,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.EXOTIC_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.811346",
+    "field_coordinates": [
+      1.394673905317923,
+      -6.783233083309055,
+      -8.02011213902536,
+      -0.8336784774400776,
+      -6.191457678314933,
+      -4.075369508340483,
+      0.3149167043208614,
+      -3.5720859412399353,
+      3.1153984623262225,
+      -3.168526379174372,
+      5.000730267859147
+    ],
+    "quantum_signature": "860adc144e51d54b",
+    "anomaly_score": 0.9999999999999999,
+    "erno_translation": "ERNO:30_10_19_19",
+    "eprom_translation": "EPROM:4_40_40"
+  },
+  {
+    "particle_id": "particle_82_1778587493",
+    "name": "SuperBaryonX-83",
+    "mass": 271329755781.44766,
+    "charge": -1.7856883529600263,
+    "spin": 12742.556835486432,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 3,
+        "top_quark": 1
+      },
+      "binding_energy": 8088538868.29614,
+      "stability_factor": 0.5242529570255444,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 3,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.811422",
+    "field_coordinates": [
+      3.2141405206279323,
+      3.9298823109918324,
+      -6.5083730771247605,
+      7.523751243067537,
+      0.21440628796234762,
+      0.12412461603119418,
+      -4.925932684393263,
+      -0.37980831751028354,
+      4.900316570264366,
+      -6.9913850493205825,
+      6.2966500859320185
+    ],
+    "quantum_signature": "1e5c1e8f607c2d00",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:65_79_31_72",
+    "eprom_translation": "EPROM:33_20_15"
+  },
+  {
+    "particle_id": "particle_83_1778587493",
+    "name": "SuperBaryonStrangeX-84",
+    "mass": 519176795131.69,
+    "charge": -0.07319532039565775,
+    "spin": 75547.17785391942,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 41092157931.28856,
+      "stability_factor": 0.9672650175959318,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.811494",
+    "field_coordinates": [
+      -5.700761714083155,
+      -4.589294848658707,
+      3.8116254774147524,
+      1.418349212579873,
+      -7.7748147448488725,
+      -2.393373720890228,
+      -0.029657050722455836,
+      1.6229880073171863,
+      -7.642871818692045,
+      5.310744483762289,
+      -5.78699254621831
+    ],
+    "quantum_signature": "5ba0750fd700c836",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:40_99_103_29",
+    "eprom_translation": "EPROM:6_40_27"
+  },
+  {
+    "particle_id": "particle_84_1778587493",
+    "name": "SuperBaryonX-85",
+    "mass": 173076536798.1898,
+    "charge": 1.845595488346696,
+    "spin": 130408.6791292865,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 2,
+        "top_quark": 1
+      },
+      "binding_energy": 12034985556.057516,
+      "stability_factor": 0.546761554445459,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 2,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.811567",
+    "field_coordinates": [
+      6.838190911002794,
+      9.47346607046822,
+      -5.464190847884607,
+      -1.8424303721934,
+      0.7620233991572469,
+      -3.2432837223576882,
+      1.6321890627771225,
+      -8.794170217057228,
+      -7.2185774521872474,
+      7.052485192995817,
+      -7.582985576027001
+    ],
+    "quantum_signature": "265ba6bf9ffba928",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:103_97_133_94",
+    "eprom_translation": "EPROM:34_34_37"
+  },
+  {
+    "particle_id": "particle_85_1778587493",
+    "name": "SuperBaryonStrangeX-86",
+    "mass": 505827248146.9931,
+    "charge": 0.6262289055621758,
+    "spin": 19879.1138829668,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 25797702898.946785,
+      "stability_factor": 0.6785789236625301,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.811637",
+    "field_coordinates": [
+      -9.520901717605065,
+      -2.8501577898551744,
+      9.71797743750486,
+      2.749136089881114,
+      -6.988672005925074,
+      -3.8160143297533278,
+      -1.8736143992788712,
+      -6.330480464208998,
+      -3.494266231393725,
+      -9.188319879535289,
+      -4.882931334605534
+    ],
+    "quantum_signature": "5623aed361844581",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:72_134_123_81",
+    "eprom_translation": "EPROM:27_20_7"
+  },
+  {
+    "particle_id": "particle_86_1778587493",
+    "name": "SuperMesonStrangeX-87",
+    "mass": 64131964995.30965,
+    "charge": 0.15338530198487446,
+    "spin": 93882.55144938997,
+    "composition": {
+      "quark_content": {
+        "up": 1,
+        "down": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 3442119632.880651,
+      "stability_factor": 0.8509479470184922,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.811713",
+    "field_coordinates": [
+      5.596637782212738,
+      8.837461960129694,
+      0.2662096275547299,
+      -4.119479217889312,
+      5.2135121858345475,
+      1.7782534792530882,
+      3.4209701448923866,
+      -1.3524960630195704,
+      -9.088892684278541,
+      -7.47948810234929,
+      -3.7398792447024887
+    ],
+    "quantum_signature": "6ba338cd0c9f40c2",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:117_7_26_132",
+    "eprom_translation": "EPROM:5_31_21"
+  },
+  {
+    "particle_id": "particle_87_1778587493",
+    "name": "SuperMesonExoticX-88",
+    "mass": 121967260696.33992,
+    "charge": 1.9924319475269652,
+    "spin": 87124.41912596617,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 3,
+        "top_quark": 1
+      },
+      "binding_energy": 8131526596.180761,
+      "stability_factor": 0.5712733326098568,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 3,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.EXOTIC_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.811795",
+    "field_coordinates": [
+      1.394673905317923,
+      -6.783233083309055,
+      -8.02011213902536,
+      -0.8336784774400776,
+      -6.191457678314933,
+      -4.075369508340483,
+      0.3149167043208614,
+      -3.5720859412399353,
+      3.1153984623262225,
+      -3.168526379174372,
+      5.000730267859147
+    ],
+    "quantum_signature": "ff7cceb463450e3a",
+    "anomaly_score": 0.9999999999999999,
+    "erno_translation": "ERNO:47_93_59_59",
+    "eprom_translation": "EPROM:4_40_40"
+  },
+  {
+    "particle_id": "particle_88_1778587493",
+    "name": "SuperHadronStrangeX-89",
+    "mass": 49487265441.54742,
+    "charge": 0.12173674760666525,
+    "spin": 327.65827040348285,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 594314906.3681457,
+      "stability_factor": 0.9456862326396408,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.811870",
+    "field_coordinates": [
+      -7.518382289324743,
+      7.077366379589154,
+      0.9723662638152781,
+      -8.820851145016665,
+      0.9181785229514556,
+      -7.2301989360004875,
+      7.372872788977052,
+      5.136098938745189,
+      7.17151164243322,
+      3.995612140730678,
+      -7.338318012668054
+    ],
+    "quantum_signature": "779187f0e6751187",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:32_18_21_16",
+    "eprom_translation": "EPROM:17_39_8"
+  },
+  {
+    "particle_id": "particle_89_1778587493",
+    "name": "SuperHadronExoticX-90",
+    "mass": 464103921299.9981,
+    "charge": -0.18824194728016488,
+    "spin": 168.01393205184664,
+    "composition": {
+      "quark_content": {
+        "down": 1,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 1,
+        "top_quark": 1
+      },
+      "binding_energy": 30941691712.159336,
+      "stability_factor": 0.5712733326098568,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 1,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.EXOTIC_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.811944",
+    "field_coordinates": [
+      1.394673905317923,
+      -6.783233083309055,
+      -8.02011213902536,
+      -0.8336784774400776,
+      -6.191457678314933,
+      -4.075369508340483,
+      0.3149167043208614,
+      -3.5720859412399353,
+      3.1153984623262225,
+      -3.168526379174372,
+      5.000730267859147
+    ],
+    "quantum_signature": "429bbbe7968ad0b3",
+    "anomaly_score": 0.9999999999999999,
+    "erno_translation": "ERNO:46_50_3_116",
+    "eprom_translation": "EPROM:4_40_40"
+  },
+  {
+    "particle_id": "particle_90_1778587493",
+    "name": "SuperMesonX-91",
+    "mass": 106170467894.07524,
+    "charge": -1.6111860851080857,
+    "spin": 402060.38422754727,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 1,
+        "top_quark": 1
+      },
+      "binding_energy": 7382630085.064353,
+      "stability_factor": 0.546761554445459,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 1,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.812023",
+    "field_coordinates": [
+      6.838190911002794,
+      9.47346607046822,
+      -5.464190847884607,
+      -1.8424303721934,
+      0.7620233991572469,
+      -3.2432837223576882,
+      1.6321890627771225,
+      -8.794170217057228,
+      -7.2185774521872474,
+      7.052485192995817,
+      -7.582985576027001
+    ],
+    "quantum_signature": "c59f360655236d98",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:134_20_96_64",
+    "eprom_translation": "EPROM:34_34_37"
+  },
+  {
+    "particle_id": "particle_91_1778587493",
+    "name": "SuperMesonStrangeX-92",
+    "mass": 563438393242.7976,
+    "charge": -0.020069097202067246,
+    "spin": 28974.170302820512,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 44595404988.79912,
+      "stability_factor": 0.9672650175959318,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.812097",
+    "field_coordinates": [
+      -5.700761714083155,
+      -4.589294848658707,
+      3.8116254774147524,
+      1.418349212579873,
+      -7.7748147448488725,
+      -2.393373720890228,
+      -0.029657050722455836,
+      1.6229880073171863,
+      -7.642871818692045,
+      5.310744483762289,
+      -5.78699254621831
+    ],
+    "quantum_signature": "9b243daa94cf99a9",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:43_94_134_107",
+    "eprom_translation": "EPROM:6_40_27"
+  },
+  {
+    "particle_id": "particle_92_1778587493",
+    "name": "SuperHadronStrangeX-93",
+    "mass": 682794494642.2368,
+    "charge": 1.3511359378202243,
+    "spin": 167610.09734098578,
+    "composition": {
+      "quark_content": {
+        "up": 3,
+        "down": 1
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 53213512076.5647,
+      "stability_factor": 0.6404088840227435,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.812171",
+    "field_coordinates": [
+      -2.6001485513375755,
+      1.2145557227123422,
+      -0.38378070158952937,
+      3.6620465254656054,
+      4.320404276690173,
+      2.115216966001226,
+      -2.097693061484902,
+      0.6950618324873048,
+      -1.1154567643141853,
+      -4.668833695709451,
+      7.697899761504345
+    ],
+    "quantum_signature": "f56908fe95e3421b",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:16_27_119_58",
+    "eprom_translation": "EPROM:17_25_19"
+  },
+  {
+    "particle_id": "particle_93_1778587493",
+    "name": "SuperMesonStrangeX-94",
+    "mass": 174579482539.70413,
+    "charge": -0.5358466473592923,
+    "spin": 111691.74744379909,
+    "composition": {
+      "quark_content": {
+        "down": 2,
+        "strange": 0
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 4638532075.2582445,
+      "stability_factor": 0.5931763181581363,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 0,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.812244",
+    "field_coordinates": [
+      -7.637110434480492,
+      -0.03853160754322715,
+      1.2370005359458958,
+      -2.2892561849173365,
+      6.071138181347532,
+      -0.3338342844652047,
+      9.273005019634294,
+      3.84260685852416,
+      -1.5718777600818754,
+      3.4263685406714757,
+      5.642393125843361
+    ],
+    "quantum_signature": "72fb6133c4aeb07f",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:46_102_17_72",
+    "eprom_translation": "EPROM:20_1_10"
+  },
+  {
+    "particle_id": "particle_94_1778587493",
+    "name": "SuperHadronX-95",
+    "mass": 313743866110.0421,
+    "charge": 1.774631114472055,
+    "spin": 164938.59288804332,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 3,
+        "top_quark": 1
+      },
+      "binding_energy": 29729804953.47888,
+      "stability_factor": 0.5361764912614111,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 3,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.812320",
+    "field_coordinates": [
+      -8.474260793417447,
+      -8.697215948907605,
+      2.4455439339251583,
+      9.992204191042234,
+      2.956148563795036,
+      3.676861347241296,
+      9.85590432705554,
+      5.4422847717006135,
+      -7.888174342300656,
+      -4.5731485322200065,
+      9.090987327674025
+    ],
+    "quantum_signature": "801e4502a89c4336",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:109_119_115_110",
+    "eprom_translation": "EPROM:23_8_15"
+  },
+  {
+    "particle_id": "particle_95_1778587493",
+    "name": "SuperHadronX-96",
+    "mass": 53011908166.40912,
+    "charge": 1.5296124275645622,
+    "spin": 207330.75679515596,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "strange_quark": 1,
+        "top_quark": 1
+      },
+      "binding_energy": 2871647317.517276,
+      "stability_factor": 0.5302891581998701,
+      "decay_channels": [
+        "weak_decay_to_kaons",
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 1,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.QUARK_GLUON_PLASMA",
+    "discovery_timestamp": "2026-05-12T05:04:53.812396",
+    "field_coordinates": [
+      -2.692700618462382,
+      8.863914109137003,
+      9.076517783991108,
+      9.589196384198356,
+      -9.264092188936623,
+      6.401563854141294,
+      8.476761964170638,
+      -7.48279572107921,
+      -9.018081459013448,
+      0.7856177935474236,
+      -3.9164778890182594
+    ],
+    "quantum_signature": "9b59b95a97c955f1",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:29_36_14_41",
+    "eprom_translation": "EPROM:17_31_41"
+  },
+  {
+    "particle_id": "particle_96_1778587493",
+    "name": "SuperHadronStrangeX-97",
+    "mass": 617539398698.5309,
+    "charge": 0.13518561027926895,
+    "spin": 180362.281707627,
+    "composition": {
+      "quark_content": {
+        "up": 2,
+        "down": 2
+      },
+      "lepton_content": {},
+      "boson_content": {},
+      "exotic_content": {
+        "top_quark": 1
+      },
+      "binding_energy": 57924108972.022156,
+      "stability_factor": 0.6551432563438085,
+      "decay_channels": [
+        "strong_decay_to_w_boson",
+        "exotic_decay_to_unknown"
+      ],
+      "quantum_numbers": {
+        "baryon_number": 1,
+        "lepton_number": 0,
+        "strangeness": 0,
+        "charm": 0,
+        "bottom": 0,
+        "top": 1
+      }
+    },
+    "state_of_matter": "StateOfMatter.STRANGE_MATTER",
+    "discovery_timestamp": "2026-05-12T05:04:53.812471",
+    "field_coordinates": [
+      7.480435582701158,
+      -3.172418310282737,
+      5.433797184704481,
+      0.19542993633757,
+      7.382829768693135,
+      -3.766216297372795,
+      -2.253992092042189,
+      5.687843070780119,
+      0.548712737006916,
+      -0.7360579380763532,
+      -9.276463046715918
+    ],
+    "quantum_signature": "f193c6f72b95b5e6",
+    "anomaly_score": 0.8999999999999999,
+    "erno_translation": "ERNO:107_38_26_88",
+    "eprom_translation": "EPROM:1_34_7"
+  }
+]

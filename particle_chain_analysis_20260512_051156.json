@@ -1,0 +1,27 @@
+{
+  "total_base_particles": 97,
+  "total_chains": 4656,
+  "total_combinations": 5000,
+  "generations": 500,
+  "chain_analysis": {
+    "avg_chain_length": 5.0,
+    "max_chain_length": 5,
+    "avg_chain_strength": 0.7635529397479761,
+    "avg_combination_potential": 0.7059969819519702
+  },
+  "combination_analysis": {
+    "avg_novelty": 0.9,
+    "avg_strength": 0.4273202253990048,
+    "max_generation": 500,
+    "high_novelty_count": 5000
+  },
+  "weight_analysis": {
+    "avg_total_weight": 1.0,
+    "avg_mass_weight": 2.91124965840261e-05,
+    "avg_charge_weight": 0.00010305465284051501,
+    "weight_diversity": 0.010309278350515464
+  },
+  "state_transitions": {
+    "StateOfMatter.STRANGE_MATTER": 5000
+  }
+}

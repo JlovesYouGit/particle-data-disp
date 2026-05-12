@@ -1,0 +1,48 @@
+{
+  "total_discoveries": 97,
+  "discovery_rate": 97,
+  "states_of_matter": {
+    "strange_matter": 70,
+    "exotic_matter": 12,
+    "quark_gluon_plasma": 15
+  },
+  "composition_analysis": {
+    "total_quarks": 259,
+    "total_leptons": 0,
+    "total_bosons": 0,
+    "total_exotic": 154
+  },
+  "anomaly_distribution": {
+    "low": 0,
+    "medium": 0,
+    "high": 97
+  },
+  "field_distribution": {},
+  "mass_distribution": {
+    "min": 19285769175.24504,
+    "max": 976001543478.237,
+    "mean": 237212571179.1023,
+    "median": 187033396163.05853
+  },
+  "charge_distribution": {
+    "positive": 47,
+    "negative": 50,
+    "neutral": 0,
+    "mean": 0.03928469968679382
+  },
+  "spin_distribution": {
+    "integer": 0,
+    "half_integer": 0,
+    "mean": 101887.42512240635
+  },
+  "erno_analysis": {
+    "total_encoded": 97,
+    "unique_patterns": 97,
+    "pattern_diversity": 1.0
+  },
+  "eprom_analysis": {
+    "total_encoded": 97,
+    "unique_patterns": 43,
+    "pattern_diversity": 0.44329896907216493
+  }
+}

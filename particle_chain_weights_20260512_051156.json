@@ -1,0 +1,875 @@
+{
+  "particle_0_1778587493": {
+    "particle_id": "particle_0_1778587493",
+    "mass_weight": 2.176436150076646e-05,
+    "charge_weight": 0.00015702021486127733,
+    "spin_weight": 0.9988873046038693,
+    "composition_weight": 0.0006226072131791134,
+    "state_weight": 0.0003113036065895567,
+    "total_weight": 1.0
+  },
+  "particle_1_1778587493": {
+    "particle_id": "particle_1_1778587493",
+    "mass_weight": 2.8545330587081795e-06,
+    "charge_weight": 2.4471186552540293e-06,
+    "spin_weight": 0.9998847280491618,
+    "composition_weight": 7.331353274945913e-05,
+    "state_weight": 3.665676637472956e-05,
+    "total_weight": 1.0
+  },
+  "particle_2_1778587493": {
+    "particle_id": "particle_2_1778587493",
+    "mass_weight": 1.7386600517655475e-06,
+    "charge_weight": 2.1838697462496872e-06,
+    "spin_weight": 0.9999280891948984,
+    "composition_weight": 4.53255168690372e-05,
+    "state_weight": 2.26627584345186e-05,
+    "total_weight": 1.0
+  },
+  "particle_3_1778587493": {
+    "particle_id": "particle_3_1778587493",
+    "mass_weight": 9.677635401747622e-05,
+    "charge_weight": 0.0001928183286980934,
+    "spin_weight": 0.9958351845293406,
+    "composition_weight": 0.0025834805252957995,
+    "state_weight": 0.0012917402626478997,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_4_1778587493": {
+    "particle_id": "particle_4_1778587493",
+    "mass_weight": 2.5941189831206927e-06,
+    "charge_weight": 1.099495854285867e-05,
+    "spin_weight": 0.9998755508971309,
+    "composition_weight": 7.390668356211931e-05,
+    "state_weight": 3.6953341781059655e-05,
+    "total_weight": 1.0
+  },
+  "particle_5_1778587493": {
+    "particle_id": "particle_5_1778587493",
+    "mass_weight": 3.636895228416747e-05,
+    "charge_weight": 0.00033742228735449766,
+    "spin_weight": 0.9982786751496786,
+    "composition_weight": 0.0008983557404551531,
+    "state_weight": 0.00044917787022757656,
+    "total_weight": 1.0
+  },
+  "particle_6_1778587493": {
+    "particle_id": "particle_6_1778587493",
+    "mass_weight": 1.6143682815619335e-06,
+    "charge_weight": 2.6920619709082003e-05,
+    "spin_weight": 0.9999059244574086,
+    "composition_weight": 4.369370306721621e-05,
+    "state_weight": 2.1846851533608106e-05,
+    "total_weight": 1.0
+  },
+  "particle_7_1778587493": {
+    "particle_id": "particle_7_1778587493",
+    "mass_weight": 6.1669628362502574e-06,
+    "charge_weight": 5.058255968874201e-05,
+    "spin_weight": 0.9996857825084583,
+    "composition_weight": 0.0001716453126777614,
+    "state_weight": 8.58226563388807e-05,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_8_1778587493": {
+    "particle_id": "particle_8_1778587493",
+    "mass_weight": 1.2954652539751244e-06,
+    "charge_weight": 2.621635356774669e-06,
+    "spin_weight": 0.9999427499052628,
+    "composition_weight": 3.555532941769207e-05,
+    "state_weight": 1.7777664708846036e-05,
+    "total_weight": 1.0
+  },
+  "particle_9_1778587493": {
+    "particle_id": "particle_9_1778587493",
+    "mass_weight": 1.0329621269455388e-06,
+    "charge_weight": 1.2002066142672228e-06,
+    "spin_weight": 0.999954419824971,
+    "composition_weight": 2.889800419184362e-05,
+    "state_weight": 1.444900209592181e-05,
+    "total_weight": 1.0
+  },
+  "particle_10_1778587493": {
+    "particle_id": "particle_10_1778587493",
+    "mass_weight": 3.1615918373699415e-06,
+    "charge_weight": 4.1551902216576515e-07,
+    "spin_weight": 0.9998669465596819,
+    "composition_weight": 8.631755297233045e-05,
+    "state_weight": 4.3158776486165224e-05,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_11_1778587493": {
+    "particle_id": "particle_11_1778587493",
+    "mass_weight": 1.6958520084887326e-06,
+    "charge_weight": 3.5307041816905256e-06,
+    "spin_weight": 0.9999253575108257,
+    "composition_weight": 4.6277288656098614e-05,
+    "state_weight": 2.3138644328049307e-05,
+    "total_weight": 1.0
+  },
+  "particle_12_1778587493": {
+    "particle_id": "particle_12_1778587493",
+    "mass_weight": 3.417642688464386e-05,
+    "charge_weight": 6.590791879679462e-05,
+    "spin_weight": 0.998598750608654,
+    "composition_weight": 0.0008674433637763265,
+    "state_weight": 0.00043372168188816326,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_13_1778587493": {
+    "particle_id": "particle_13_1778587493",
+    "mass_weight": 1.0071642744784805e-05,
+    "charge_weight": 1.3774591016215672e-05,
+    "spin_weight": 0.9995667510149118,
+    "composition_weight": 0.00027293516755145554,
+    "state_weight": 0.00013646758377572777,
+    "total_weight": 1.0
+  },
+  "particle_14_1778587493": {
+    "particle_id": "particle_14_1778587493",
+    "mass_weight": 3.5403377762036e-05,
+    "charge_weight": 0.00010144687618847533,
+    "spin_weight": 0.9984873825515505,
+    "composition_weight": 0.0009171781296660583,
+    "state_weight": 0.00045858906483302916,
+    "total_weight": 1.0
+  },
+  "particle_15_1778587493": {
+    "particle_id": "particle_15_1778587493",
+    "mass_weight": 2.348984422219436e-06,
+    "charge_weight": 2.5250079884862195e-06,
+    "spin_weight": 0.9999020224045694,
+    "composition_weight": 6.206906867989797e-05,
+    "state_weight": 3.1034534339948984e-05,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_16_1778587493": {
+    "particle_id": "particle_16_1778587493",
+    "mass_weight": 4.126650706833977e-05,
+    "charge_weight": 1.9563142395574114e-05,
+    "spin_weight": 0.9984029538820871,
+    "composition_weight": 0.0010241443122993655,
+    "state_weight": 0.0005120721561496827,
+    "total_weight": 1.0
+  },
+  "particle_17_1778587493": {
+    "particle_id": "particle_17_1778587493",
+    "mass_weight": 2.3808263608007045e-05,
+    "charge_weight": 4.886843573577932e-05,
+    "spin_weight": 0.9989477897580653,
+    "composition_weight": 0.0006530223617273192,
+    "state_weight": 0.0003265111808636596,
+    "total_weight": 1.0
+  },
+  "particle_18_1778587493": {
+    "particle_id": "particle_18_1778587493",
+    "mass_weight": 2.7281784807258516e-06,
+    "charge_weight": 2.2341669147186088e-05,
+    "spin_weight": 0.9998702628048715,
+    "composition_weight": 6.977823166710303e-05,
+    "state_weight": 3.4889115833551515e-05,
+    "total_weight": 1.0
+  },
+  "particle_19_1778587493": {
+    "particle_id": "particle_19_1778587493",
+    "mass_weight": 2.5364747561760123e-06,
+    "charge_weight": 9.103853908290984e-06,
+    "spin_weight": 0.9998898766455016,
+    "composition_weight": 6.565535055604702e-05,
+    "state_weight": 3.282767527802351e-05,
+    "total_weight": 1.0
+  },
+  "particle_20_1778587493": {
+    "particle_id": "particle_20_1778587493",
+    "mass_weight": 5.9985338643901836e-05,
+    "charge_weight": 8.556567928674544e-05,
+    "spin_weight": 0.9973533365930606,
+    "composition_weight": 0.0016674082593391697,
+    "state_weight": 0.0008337041296695849,
+    "total_weight": 1.0
+  },
+  "particle_21_1778587493": {
+    "particle_id": "particle_21_1778587493",
+    "mass_weight": 1.4664902412846273e-06,
+    "charge_weight": 4.116203219939525e-06,
+    "spin_weight": 0.9999356377313996,
+    "composition_weight": 3.918638342610843e-05,
+    "state_weight": 1.9593191713054215e-05,
+    "total_weight": 1.0
+  },
+  "particle_22_1778587493": {
+    "particle_id": "particle_22_1778587493",
+    "mass_weight": 4.1963465453017e-07,
+    "charge_weight": 5.943819724080128e-07,
+    "spin_weight": 0.9999811056332633,
+    "composition_weight": 1.1920233406599223e-05,
+    "state_weight": 5.960116703299612e-06,
+    "total_weight": 1.0
+  },
+  "particle_23_1778587493": {
+    "particle_id": "particle_23_1778587493",
+    "mass_weight": 7.333078901073988e-07,
+    "charge_weight": 1.0706339442728965e-07,
+    "spin_weight": 0.9999696414520474,
+    "composition_weight": 1.9678784445432338e-05,
+    "state_weight": 9.839392222716169e-06,
+    "total_weight": 1.0
+  },
+  "particle_24_1778587493": {
+    "particle_id": "particle_24_1778587493",
+    "mass_weight": 2.8378486875413386e-06,
+    "charge_weight": 1.1619691735875076e-05,
+    "spin_weight": 0.9998701207426619,
+    "composition_weight": 7.694781127647964e-05,
+    "state_weight": 3.847390563823982e-05,
+    "total_weight": 1.0
+  },
+  "particle_25_1778587493": {
+    "particle_id": "particle_25_1778587493",
+    "mass_weight": 2.4486839454182857e-06,
+    "charge_weight": 1.9111277399945002e-05,
+    "spin_weight": 0.9998762829545551,
+    "composition_weight": 6.810472273300614e-05,
+    "state_weight": 3.405236136650307e-05,
+    "total_weight": 1.0
+  },
+  "particle_26_1778587493": {
+    "particle_id": "particle_26_1778587493",
+    "mass_weight": 1.2130198963816348e-06,
+    "charge_weight": 5.734690761225727e-07,
+    "spin_weight": 0.9999488567139955,
+    "composition_weight": 3.2904531354669285e-05,
+    "state_weight": 1.6452265677334642e-05,
+    "total_weight": 1.0
+  },
+  "particle_27_1778587493": {
+    "particle_id": "particle_27_1778587493",
+    "mass_weight": 5.531428166982199e-06,
+    "charge_weight": 6.414777395816194e-05,
+    "spin_weight": 0.9997149529492716,
+    "composition_weight": 0.00014357856573553193,
+    "state_weight": 7.178928286776597e-05,
+    "total_weight": 1.0
+  },
+  "particle_28_1778587493": {
+    "particle_id": "particle_28_1778587493",
+    "mass_weight": 1.0757761746864905e-06,
+    "charge_weight": 1.281515736174012e-05,
+    "spin_weight": 0.9999430967449681,
+    "composition_weight": 2.867488099697238e-05,
+    "state_weight": 1.433744049848619e-05,
+    "total_weight": 1.0
+  },
+  "particle_29_1778587493": {
+    "particle_id": "particle_29_1778587493",
+    "mass_weight": 9.705108353307211e-07,
+    "charge_weight": 2.498840998211059e-06,
+    "spin_weight": 0.9999563051488944,
+    "composition_weight": 2.681699951474129e-05,
+    "state_weight": 1.3408499757370645e-05,
+    "total_weight": 1.0
+  },
+  "particle_30_1778587493": {
+    "particle_id": "particle_30_1778587493",
+    "mass_weight": 1.061622764263174e-06,
+    "charge_weight": 1.0566315802708015e-06,
+    "spin_weight": 0.9999575527399734,
+    "composition_weight": 2.688600378800713e-05,
+    "state_weight": 1.3443001894003564e-05,
+    "total_weight": 1.0
+  },
+  "particle_31_1778587493": {
+    "particle_id": "particle_31_1778587493",
+    "mass_weight": 1.8700147062940903e-06,
+    "charge_weight": 1.0710973575986593e-05,
+    "spin_weight": 0.9999086811547903,
+    "composition_weight": 5.249190461833932e-05,
+    "state_weight": 2.624595230916966e-05,
+    "total_weight": 1.0
+  },
+  "particle_32_1778587493": {
+    "particle_id": "particle_32_1778587493",
+    "mass_weight": 7.650519447333768e-07,
+    "charge_weight": 8.804226596158813e-06,
+    "spin_weight": 0.9999593175495645,
+    "composition_weight": 2.0742114596441598e-05,
+    "state_weight": 1.0371057298220799e-05,
+    "total_weight": 1.0
+  },
+  "particle_33_1778587493": {
+    "particle_id": "particle_33_1778587493",
+    "mass_weight": 6.0089747814007055e-05,
+    "charge_weight": 0.0006869071715399538,
+    "spin_weight": 0.9967830185344261,
+    "composition_weight": 0.0016466563641466948,
+    "state_weight": 0.0008233281820733474,
+    "total_weight": 1.0
+  },
+  "particle_34_1778587493": {
+    "particle_id": "particle_34_1778587493",
+    "mass_weight": 1.2289660559803678e-06,
+    "charge_weight": 4.846315649462988e-06,
+    "spin_weight": 0.9999440875772845,
+    "composition_weight": 3.3224760673379285e-05,
+    "state_weight": 1.6612380336689643e-05,
+    "total_weight": 1.0
+  },
+  "particle_35_1778587493": {
+    "particle_id": "particle_35_1778587493",
+    "mass_weight": 3.820311700060767e-06,
+    "charge_weight": 1.6546983117837105e-05,
+    "spin_weight": 0.9998310731066706,
+    "composition_weight": 9.903973234101586e-05,
+    "state_weight": 4.951986617050793e-05,
+    "total_weight": 1.0
+  },
+  "particle_36_1778587493": {
+    "particle_id": "particle_36_1778587493",
+    "mass_weight": 1.1040322694534712e-06,
+    "charge_weight": 2.1223178957386034e-07,
+    "spin_weight": 0.9999540683171593,
+    "composition_weight": 2.974361252114224e-05,
+    "state_weight": 1.487180626057112e-05,
+    "total_weight": 1.0
+  },
+  "particle_37_1778587493": {
+    "particle_id": "particle_37_1778587493",
+    "mass_weight": 2.891887655723989e-06,
+    "charge_weight": 2.219087263235503e-06,
+    "spin_weight": 0.9998786323983107,
+    "composition_weight": 7.750441784687401e-05,
+    "state_weight": 3.8752208923437006e-05,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_38_1778587493": {
+    "particle_id": "particle_38_1778587493",
+    "mass_weight": 5.133347346049656e-07,
+    "charge_weight": 8.893998205797879e-07,
+    "spin_weight": 0.9999777620373875,
+    "composition_weight": 1.3890152038125192e-05,
+    "state_weight": 6.945076019062596e-06,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_39_1778587493": {
+    "particle_id": "particle_39_1778587493",
+    "mass_weight": 1.7897736752843963e-05,
+    "charge_weight": 1.633191100928957e-05,
+    "spin_weight": 0.9992774646127587,
+    "composition_weight": 0.0004588704929862175,
+    "state_weight": 0.00022943524649310875,
+    "total_weight": 1.0000000000000002
+  },
+  "particle_40_1778587493": {
+    "particle_id": "particle_40_1778587493",
+    "mass_weight": 1.582164188759343e-05,
+    "charge_weight": 6.722250117246699e-05,
+    "spin_weight": 0.999268124351624,
+    "composition_weight": 0.0004325543368772649,
+    "state_weight": 0.00021627716843863244,
+    "total_weight": 1.0
+  },
+  "particle_41_1778587493": {
+    "particle_id": "particle_41_1778587493",
+    "mass_weight": 6.992720958717809e-06,
+    "charge_weight": 2.5794461801430317e-06,
+    "spin_weight": 0.9997142604805369,
+    "composition_weight": 0.0001841115682161555,
+    "state_weight": 9.205578410807776e-05,
+    "total_weight": 1.0
+  },
+  "particle_42_1778587493": {
+    "particle_id": "particle_42_1778587493",
+    "mass_weight": 0.00017144878647023523,
+    "charge_weight": 0.003444034071144793,
+    "spin_weight": 0.9896581504252678,
+    "composition_weight": 0.0044842444780781145,
+    "state_weight": 0.0022421222390390573,
+    "total_weight": 1.0
+  },
+  "particle_43_1778587493": {
+    "particle_id": "particle_43_1778587493",
+    "mass_weight": 0.00012956760512673225,
+    "charge_weight": 9.735712885251442e-05,
+    "spin_weight": 0.9947810274841286,
+    "composition_weight": 0.003328031854594839,
+    "state_weight": 0.0016640159272974194,
+    "total_weight": 1.0
+  },
+  "particle_44_1778587493": {
+    "particle_id": "particle_44_1778587493",
+    "mass_weight": 1.2530474367552315e-06,
+    "charge_weight": 9.88008595036357e-06,
+    "spin_weight": 0.9999392188460697,
+    "composition_weight": 3.309868036214222e-05,
+    "state_weight": 1.654934018107111e-05,
+    "total_weight": 1.0
+  },
+  "particle_45_1778587493": {
+    "particle_id": "particle_45_1778587493",
+    "mass_weight": 1.624181455176951e-06,
+    "charge_weight": 1.412043947630231e-06,
+    "spin_weight": 0.99993369133016,
+    "composition_weight": 4.2181629624861635e-05,
+    "state_weight": 2.1090814812430818e-05,
+    "total_weight": 1.0
+  },
+  "particle_46_1778587493": {
+    "particle_id": "particle_46_1778587493",
+    "mass_weight": 6.777033589527455e-07,
+    "charge_weight": 1.3445204697234905e-05,
+    "spin_weight": 0.999958687008,
+    "composition_weight": 1.8126722629218093e-05,
+    "state_weight": 9.063361314609047e-06,
+    "total_weight": 1.0
+  },
+  "particle_47_1778587493": {
+    "particle_id": "particle_47_1778587493",
+    "mass_weight": 2.945132489831322e-06,
+    "charge_weight": 1.8082058930785677e-05,
+    "spin_weight": 0.9998563158658004,
+    "composition_weight": 8.177129518599696e-05,
+    "state_weight": 4.088564759299848e-05,
+    "total_weight": 1.0
+  },
+  "particle_48_1778587493": {
+    "particle_id": "particle_48_1778587493",
+    "mass_weight": 1.7518025108410477e-06,
+    "charge_weight": 4.946800302043678e-06,
+    "spin_weight": 0.9999188837704793,
+    "composition_weight": 4.961175113850291e-05,
+    "state_weight": 2.4805875569251454e-05,
+    "total_weight": 1.0
+  },
+  "particle_49_1778587493": {
+    "particle_id": "particle_49_1778587493",
+    "mass_weight": 1.0337278796118554e-05,
+    "charge_weight": 2.394237551115308e-06,
+    "spin_weight": 0.999591311237639,
+    "composition_weight": 0.0002639714973425178,
+    "state_weight": 0.0001319857486712589,
+    "total_weight": 1.0
+  },
+  "particle_50_1778587493": {
+    "particle_id": "particle_50_1778587493",
+    "mass_weight": 7.156127278346272e-06,
+    "charge_weight": 1.398822527698844e-05,
+    "spin_weight": 0.9996874871836864,
+    "composition_weight": 0.00019424564250547778,
+    "state_weight": 9.712282125273889e-05,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_51_1778587493": {
+    "particle_id": "particle_51_1778587493",
+    "mass_weight": 2.512190708505358e-06,
+    "charge_weight": 4.717771936589485e-06,
+    "spin_weight": 0.9998941963347187,
+    "composition_weight": 6.571580175753629e-05,
+    "state_weight": 3.2857900878768144e-05,
+    "total_weight": 1.0
+  },
+  "particle_52_1778587493": {
+    "particle_id": "particle_52_1778587493",
+    "mass_weight": 3.749573267317176e-06,
+    "charge_weight": 2.984294801826648e-05,
+    "spin_weight": 0.9998092546344836,
+    "composition_weight": 0.00010476856282052879,
+    "state_weight": 5.238428141026439e-05,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_53_1778587493": {
+    "particle_id": "particle_53_1778587493",
+    "mass_weight": 7.06375274851052e-07,
+    "charge_weight": 3.32198959628028e-07,
+    "spin_weight": 0.9999709153412261,
+    "composition_weight": 1.8697389692973624e-05,
+    "state_weight": 9.348694846486812e-06,
+    "total_weight": 1.0
+  },
+  "particle_54_1778587493": {
+    "particle_id": "particle_54_1778587493",
+    "mass_weight": 2.1819650309112893e-06,
+    "charge_weight": 4.6481383647805886e-06,
+    "spin_weight": 0.9999010818581472,
+    "composition_weight": 6.139202563802784e-05,
+    "state_weight": 3.069601281901392e-05,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_55_1778587493": {
+    "particle_id": "particle_55_1778587493",
+    "mass_weight": 3.32449366658969e-06,
+    "charge_weight": 7.262189593527284e-06,
+    "spin_weight": 0.999854997955504,
+    "composition_weight": 8.961024082391266e-05,
+    "state_weight": 4.480512041195633e-05,
+    "total_weight": 1.0
+  },
+  "particle_56_1778587493": {
+    "particle_id": "particle_56_1778587493",
+    "mass_weight": 2.011936518292607e-05,
+    "charge_weight": 1.9297838238150544e-05,
+    "spin_weight": 0.9992106518791662,
+    "composition_weight": 0.0004999539449417749,
+    "state_weight": 0.00024997697247088746,
+    "total_weight": 1.0
+  },
+  "particle_57_1778587493": {
+    "particle_id": "particle_57_1778587493",
+    "mass_weight": 8.444950006137879e-07,
+    "charge_weight": 8.338407916186098e-06,
+    "spin_weight": 0.9999566156664795,
+    "composition_weight": 2.2800953735735077e-05,
+    "state_weight": 1.1400476867867538e-05,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_58_1778587493": {
+    "particle_id": "particle_58_1778587493",
+    "mass_weight": 1.6279989860198236e-06,
+    "charge_weight": 6.485747625601855e-07,
+    "spin_weight": 0.9999315766811164,
+    "composition_weight": 4.409783009000766e-05,
+    "state_weight": 2.204891504500383e-05,
+    "total_weight": 1.0
+  },
+  "particle_59_1778587493": {
+    "particle_id": "particle_59_1778587493",
+    "mass_weight": 8.819109881698184e-07,
+    "charge_weight": 7.265052444958974e-06,
+    "spin_weight": 0.9999559259847419,
+    "composition_weight": 2.3951367883292858e-05,
+    "state_weight": 1.1975683941646429e-05,
+    "total_weight": 1.0
+  },
+  "particle_60_1778587493": {
+    "particle_id": "particle_60_1778587493",
+    "mass_weight": 3.3745895392456536e-06,
+    "charge_weight": 3.1691728452673194e-05,
+    "spin_weight": 0.9998345025139552,
+    "composition_weight": 8.69541120352342e-05,
+    "state_weight": 4.34770560176171e-05,
+    "total_weight": 1.0
+  },
+  "particle_61_1778587493": {
+    "particle_id": "particle_61_1778587493",
+    "mass_weight": 1.0203737439184235e-05,
+    "charge_weight": 5.918929063481068e-05,
+    "spin_weight": 0.9995170392894065,
+    "composition_weight": 0.0002757117883463376,
+    "state_weight": 0.0001378558941731688,
+    "total_weight": 1.0
+  },
+  "particle_62_1778587493": {
+    "particle_id": "particle_62_1778587493",
+    "mass_weight": 1.92476537716551e-06,
+    "charge_weight": 3.219117521248174e-07,
+    "spin_weight": 0.9999215781504549,
+    "composition_weight": 5.078344827720931e-05,
+    "state_weight": 2.5391724138604655e-05,
+    "total_weight": 1.0
+  },
+  "particle_63_1778587493": {
+    "particle_id": "particle_63_1778587493",
+    "mass_weight": 6.166444167791881e-06,
+    "charge_weight": 5.256798405846961e-05,
+    "spin_weight": 0.9996846115881258,
+    "composition_weight": 0.00017110265576528928,
+    "state_weight": 8.555132788264464e-05,
+    "total_weight": 1.0
+  },
+  "particle_64_1778587493": {
+    "particle_id": "particle_64_1778587493",
+    "mass_weight": 1.2421093864716272e-06,
+    "charge_weight": 2.8237232940971684e-06,
+    "spin_weight": 0.9999485370369099,
+    "composition_weight": 3.159808693978083e-05,
+    "state_weight": 1.5799043469890416e-05,
+    "total_weight": 1.0000000000000002
+  },
+  "particle_65_1778587493": {
+    "particle_id": "particle_65_1778587493",
+    "mass_weight": 1.559778078370052e-05,
+    "charge_weight": 0.00022125545549858355,
+    "spin_weight": 0.9991093860823538,
+    "composition_weight": 0.00043584045424258756,
+    "state_weight": 0.00021792022712129378,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_66_1778587493": {
+    "particle_id": "particle_66_1778587493",
+    "mass_weight": 7.915277343556742e-07,
+    "charge_weight": 3.898153266261842e-06,
+    "spin_weight": 0.9999632490338233,
+    "composition_weight": 2.137419011737877e-05,
+    "state_weight": 1.0687095058689384e-05,
+    "total_weight": 1.0
+  },
+  "particle_67_1778587493": {
+    "particle_id": "particle_67_1778587493",
+    "mass_weight": 1.6958587368096182e-06,
+    "charge_weight": 2.651720118765757e-06,
+    "spin_weight": 0.9999297539694701,
+    "composition_weight": 4.39323011162369e-05,
+    "state_weight": 2.196615055811845e-05,
+    "total_weight": 1.0
+  },
+  "particle_68_1778587493": {
+    "particle_id": "particle_68_1778587493",
+    "mass_weight": 8.050296657146249e-07,
+    "charge_weight": 1.0751125119606893e-05,
+    "spin_weight": 0.9999567310446554,
+    "composition_weight": 2.1141867039484466e-05,
+    "state_weight": 1.0570933519742233e-05,
+    "total_weight": 1.0
+  },
+  "particle_69_1778587493": {
+    "particle_id": "particle_69_1778587493",
+    "mass_weight": 3.5989197492301e-06,
+    "charge_weight": 9.661505683164067e-06,
+    "spin_weight": 0.9998457807787677,
+    "composition_weight": 9.397253053330238e-05,
+    "state_weight": 4.698626526665119e-05,
+    "total_weight": 1.0
+  },
+  "particle_70_1778587493": {
+    "particle_id": "particle_70_1778587493",
+    "mass_weight": 3.5737166933548175e-06,
+    "charge_weight": 3.268112354906973e-06,
+    "spin_weight": 0.9998444713157033,
+    "composition_weight": 9.912457016561329e-05,
+    "state_weight": 4.956228508280664e-05,
+    "total_weight": 1.0
+  },
+  "particle_71_1778587493": {
+    "particle_id": "particle_71_1778587493",
+    "mass_weight": 2.3462026041179305e-06,
+    "charge_weight": 1.5764920014175127e-05,
+    "spin_weight": 0.9998866458438539,
+    "composition_weight": 6.349535568519446e-05,
+    "state_weight": 3.174767784259723e-05,
+    "total_weight": 1.0
+  },
+  "particle_72_1778587493": {
+    "particle_id": "particle_72_1778587493",
+    "mass_weight": 2.157675223272634e-06,
+    "charge_weight": 7.2581463418025725e-06,
+    "spin_weight": 0.9999032541665394,
+    "composition_weight": 5.822000793036403e-05,
+    "state_weight": 2.9110003965182015e-05,
+    "total_weight": 1.0
+  },
+  "particle_73_1778587493": {
+    "particle_id": "particle_73_1778587493",
+    "mass_weight": 5.766633309938397e-07,
+    "charge_weight": 6.969796710775206e-06,
+    "spin_weight": 0.9999707324340609,
+    "composition_weight": 1.4480737264910824e-05,
+    "state_weight": 7.240368632455412e-06,
+    "total_weight": 1.0
+  },
+  "particle_74_1778587493": {
+    "particle_id": "particle_74_1778587493",
+    "mass_weight": 1.5537948058352502e-06,
+    "charge_weight": 3.4916995766271e-07,
+    "spin_weight": 0.9999340270313537,
+    "composition_weight": 4.2713335921864024e-05,
+    "state_weight": 2.1356667960932012e-05,
+    "total_weight": 1.0
+  },
+  "particle_75_1778587493": {
+    "particle_id": "particle_75_1778587493",
+    "mass_weight": 0.00017589800155327795,
+    "charge_weight": 0.0003689290526821019,
+    "spin_weight": 0.9929427341366527,
+    "composition_weight": 0.004341625872741317,
+    "state_weight": 0.0021708129363706584,
+    "total_weight": 1.0
+  },
+  "particle_76_1778587493": {
+    "particle_id": "particle_76_1778587493",
+    "mass_weight": 5.621170804078912e-07,
+    "charge_weight": 1.7377564796713487e-06,
+    "spin_weight": 0.9999743593823687,
+    "composition_weight": 1.556049604747245e-05,
+    "state_weight": 7.780248023736225e-06,
+    "total_weight": 1.0
+  },
+  "particle_77_1778587493": {
+    "particle_id": "particle_77_1778587493",
+    "mass_weight": 9.470698719942067e-07,
+    "charge_weight": 1.176448378870541e-05,
+    "spin_weight": 0.9999483756091768,
+    "composition_weight": 2.5941891441702696e-05,
+    "state_weight": 1.2970945720851348e-05,
+    "total_weight": 1.0
+  },
+  "particle_78_1778587493": {
+    "particle_id": "particle_78_1778587493",
+    "mass_weight": 1.8536775936464133e-05,
+    "charge_weight": 0.00010102517873571505,
+    "spin_weight": 0.9991513543037938,
+    "composition_weight": 0.0004860558276893429,
+    "state_weight": 0.00024302791384467145,
+    "total_weight": 1.0
+  },
+  "particle_79_1778587493": {
+    "particle_id": "particle_79_1778587493",
+    "mass_weight": 3.73274319689618e-05,
+    "charge_weight": 0.0004727759982880388,
+    "spin_weight": 0.9980641267076453,
+    "composition_weight": 0.0009505132413983975,
+    "state_weight": 0.00047525662069919876,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_80_1778587493": {
+    "particle_id": "particle_80_1778587493",
+    "mass_weight": 5.488272771483117e-06,
+    "charge_weight": 1.8094894380171987e-05,
+    "spin_weight": 0.9997673336059523,
+    "composition_weight": 0.000139388817930718,
+    "state_weight": 6.9694408965359e-05,
+    "total_weight": 1.0
+  },
+  "particle_81_1778587493": {
+    "particle_id": "particle_81_1778587493",
+    "mass_weight": 1.9353678731344004e-06,
+    "charge_weight": 1.4703294239368584e-05,
+    "spin_weight": 0.9999066203397995,
+    "composition_weight": 5.116066539201507e-05,
+    "state_weight": 2.5580332696007536e-05,
+    "total_weight": 1.0
+  },
+  "particle_82_1778587493": {
+    "particle_id": "particle_82_1778587493",
+    "mass_weight": 1.434711829576288e-05,
+    "charge_weight": 0.00023336445219142746,
+    "spin_weight": 0.9991642014695902,
+    "composition_weight": 0.00039205797328172097,
+    "state_weight": 0.00019602898664086048,
+    "total_weight": 1.0
+  },
+  "particle_83_1778587493": {
+    "particle_id": "particle_83_1778587493",
+    "mass_weight": 2.365532396799873e-06,
+    "charge_weight": 1.6146149858299352e-06,
+    "spin_weight": 0.9998967543886921,
+    "composition_weight": 6.617697595018879e-05,
+    "state_weight": 3.308848797509439e-05,
+    "total_weight": 1.0
+  },
+  "particle_84_1778587493": {
+    "particle_id": "particle_84_1778587493",
+    "mass_weight": 1.4264182354221536e-06,
+    "charge_weight": 2.3585383079010355e-05,
+    "spin_weight": 0.9999174814348656,
+    "composition_weight": 3.8337842546643404e-05,
+    "state_weight": 1.9168921273321702e-05,
+    "total_weight": 1.0
+  },
+  "particle_85_1778587493": {
+    "particle_id": "particle_85_1778587493",
+    "mass_weight": 8.995162759364274e-06,
+    "charge_weight": 5.248005950855195e-05,
+    "spin_weight": 0.9995614098510801,
+    "composition_weight": 0.00025140995110137763,
+    "state_weight": 0.00012570497555068882,
+    "total_weight": 1.0
+  },
+  "particle_86_1778587493": {
+    "particle_id": "particle_86_1778587493",
+    "mass_weight": 2.0573749971706088e-06,
+    "charge_weight": 2.722769281963104e-06,
+    "spin_weight": 0.9999153395698637,
+    "composition_weight": 5.325352390475327e-05,
+    "state_weight": 2.6626761952376636e-05,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_87_1778587493": {
+    "particle_id": "particle_87_1778587493",
+    "mass_weight": 2.163150786535385e-06,
+    "charge_weight": 3.810987076182487e-05,
+    "spin_weight": 0.9998736540670826,
+    "composition_weight": 5.7381940912653074e-05,
+    "state_weight": 2.8690970456326537e-05,
+    "total_weight": 1.0
+  },
+  "particle_88_1778587493": {
+    "particle_id": "particle_88_1778587493",
+    "mass_weight": 0.0005814884173345253,
+    "charge_weight": 0.0006046514017417517,
+    "spin_weight": 0.9764629155291964,
+    "composition_weight": 0.014900629767818262,
+    "state_weight": 0.007450314883909131,
+    "total_weight": 1.0
+  },
+  "particle_89_1778587493": {
+    "particle_id": "particle_89_1778587493",
+    "mass_weight": 0.0010195442245744168,
+    "charge_weight": 0.0017825221304714068,
+    "spin_weight": 0.9545860200782985,
+    "composition_weight": 0.028407942377770414,
+    "state_weight": 0.014203971188885207,
+    "total_weight": 1.0
+  },
+  "particle_90_1778587493": {
+    "particle_id": "particle_90_1778587493",
+    "mass_weight": 4.7125493060330205e-07,
+    "charge_weight": 6.678700406918121e-06,
+    "spin_weight": 0.9999741966115743,
+    "composition_weight": 1.2435622058770604e-05,
+    "state_weight": 6.217811029385302e-06,
+    "total_weight": 1.0
+  },
+  "particle_91_1778587493": {
+    "particle_id": "particle_91_1778587493",
+    "mass_weight": 6.148896406054886e-06,
+    "charge_weight": 1.1541174374169544e-06,
+    "spin_weight": 0.9997339146196114,
+    "composition_weight": 0.00017252157769678938,
+    "state_weight": 8.626078884839469e-05,
+    "total_weight": 1.0
+  },
+  "particle_92_1778587493": {
+    "particle_id": "particle_92_1778587493",
+    "mass_weight": 1.0559271416181553e-06,
+    "charge_weight": 1.3434511856162226e-05,
+    "spin_weight": 0.9999407655040495,
+    "composition_weight": 2.9829371301830677e-05,
+    "state_weight": 1.4914685650915338e-05,
+    "total_weight": 1.0
+  },
+  "particle_93_1778587493": {
+    "particle_id": "particle_93_1778587493",
+    "mass_weight": 1.6649265786464013e-06,
+    "charge_weight": 7.995301120661426e-06,
+    "spin_weight": 0.9999231958324809,
+    "composition_weight": 4.4762626546586216e-05,
+    "state_weight": 2.2381313273293108e-05,
+    "total_weight": 1.0
+  },
+  "particle_94_1778587493": {
+    "particle_id": "particle_94_1778587493",
+    "mass_weight": 1.1033972889911594e-06,
+    "charge_weight": 1.7931083869261926e-05,
+    "spin_weight": 0.9999354969835762,
+    "composition_weight": 3.0312356843686382e-05,
+    "state_weight": 1.5156178421843191e-05,
+    "total_weight": 1.0
+  },
+  "particle_95_1778587493": {
+    "particle_id": "particle_95_1778587493",
+    "mass_weight": 9.385486126611748e-07,
+    "charge_weight": 1.2295465135858146e-05,
+    "spin_weight": 0.9999505936905023,
+    "composition_weight": 2.4114863832732243e-05,
+    "state_weight": 1.2057431916366122e-05,
+    "total_weight": 0.9999999999999999
+  },
+  "particle_96_1778587493": {
+    "particle_id": "particle_96_1778587493",
+    "mass_weight": 9.847866421277803e-07,
+    "charge_weight": 1.2491496358516092e-06,
+    "spin_weight": 0.9999561849120764,
+    "composition_weight": 2.7720767763767735e-05,
+    "state_weight": 1.3860383881883868e-05,
+    "total_weight": 1.0
+  }
+}
